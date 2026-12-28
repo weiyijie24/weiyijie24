@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232" role="img" aria-labelledby="title">
+  <title id="title">weiyijie24 · Open source — connected nodes tracing a W</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#0b162d"/><stop offset=".64" stop-color="#102848"/><stop offset="1" stop-color="#143f55"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#8baaff"/><stop offset="1" stop-color="#56f4d3"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.1" fill="#b2ccff" opacity=".22"/></pattern>
+  </defs>
+  <rect width="1000" height="232" rx="22" fill="url(#bg)"/>
+  <path d="M493 0H978Q1000 0 1000 22V210Q1000 232 978 232H493Z" fill="url(#dots)"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="54" y="128" font-size="76" font-weight="700" letter-spacing="-3" fill="#f4f8ff">weiyijie<tspan fill="#68f1d5">24</tspan></text>
+    <text x="59" y="176" font-family="ui-monospace, Consolas, monospace" font-size="20" letter-spacing="3.5" fill="#c4d9f9">OPEN SOURCE</text>
+  </g>
+  <g stroke="#90c8fa" stroke-width="1.5" fill="none" opacity=".46">
+    <path d="M490 163L576 62 707 26 764 90 854 169 965 132 938 49 707 26 674 169 490 163 570 211 674 169 764 90 938 49 854 169 796 214 674 169 576 62 764 90"/>
+    <path d="M576 62L519 23M854 169L943 218M965 132L1000 99M490 163L457 111M938 49L987 7"/>
+  </g>
+  <g fill="#8cb9e7"><circle cx="490" cy="163" r="5"/><circle cx="570" cy="211" r="4"/><circle cx="707" cy="26" r="5"/><circle cx="965" cy="132" r="5"/><circle cx="796" cy="214" r="4"/><circle cx="519" cy="23" r="3"/><circle cx="943" cy="218" r="3"/></g>
+  <path d="M576 62L674 169 764 90 854 169 938 49" stroke="url(#line)" stroke-width="7" fill="none" stroke-linejoin="round"/>
+  <g stroke="#122945" stroke-width="5" fill="#9bbaff"><circle cx="576" cy="62" r="12"/><circle cx="674" cy="169" r="12"/><circle cx="764" cy="90" r="12" fill="#e7f5ff"/><circle cx="854" cy="169" r="12" fill="#70e9dd"/><circle cx="938" cy="49" r="13" fill="#67f6d3"/></g>
+  <circle cx="938" cy="49" r="21" fill="none" stroke="#67f6d3" opacity=".7" stroke-width="2"/>
+</svg>
