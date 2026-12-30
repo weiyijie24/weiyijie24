@@ -1,51 +1,72 @@
-![weiyijie24 · Open source](./graph.svg)
+![weiyijie24 · Python / Graphs / Tools](./field.svg)
 
-### 你好，我是 weiyijie24 👋
-
-我喜欢用几行代码复现一个棘手的 bug，再写个测试，防止它悄悄回来。
-
+**你好 👋**　我喜欢用几行代码复现一个棘手的 bug，再写个测试，防止它悄悄回来。<br>
 I like turning tricky bugs into small, reproducible tests.
 
-## 开源贡献 · Selected contributions
+## 这两棵树一样吗？
 
-[图计算](#graph)　·　[图表生成](#diagram)　·　[命令行](#shell)　·　[数据可视化](#viz)
+我在 [NetworkX 的教程提案](https://github.com/networkx/nx-guides/pull/163) 里画了两棵树。它们各有 6 个节点、5 条边，只有橙色叶子接的位置不同。
+
+**只移动节点，不改连线，能让它们完全重合吗？**
+
+![左图从双圈节点伸出的三条分支分别长 1、1、3 条边，右图分别长 1、2、2 条边。](./trees.svg)
+
+<details>
+<summary><strong>展开答案</strong>　·　从双圈节点看起</summary>
+
+**不能。** 每棵树里，只有双圈节点连着 3 条边，所以这两个节点必须重合。再数一数它们的三个邻居各连了几条边。
+
+- 左图的邻居度数之和为 **2 + 1 + 1 = 4**。
+- 右图的邻居度数之和为 **2 + 2 + 1 = 5**。
+
+移动节点不会改变这个和，所以两棵树不同构。反过来，和相同也不能证明两张图同构。
+
+[原问题 #154](https://github.com/networkx/nx-guides/issues/154)　·　[用 Python 验证](https://github.com/networkx/nx-guides/pull/163/files)
+
+</details>
+
+## 开源贡献 · Open PRs
 
 <a id="graph"></a>
-#### 01　PyGraphistry　`Python`　`pandas`
 
-**两个节点、一条边，折叠时为什么会报线程锁错误？**
+### [PyGraphistry](https://github.com/graphistry/pygraphistry/pull/3256)　线程锁之谜
 
-`collapse()` 深拷贝了整个图对象，连数据库连接也一起复制。我把复制范围缩小到需要修改的节点表和边表，让新图沿用原来的会话。
+只有两个节点、一条边，为什么 `collapse()` 会报线程锁错误？它试图复制整个图对象，连数据库连接里的锁也没放过。我的改动只复制要修改的两张表，保留原会话。
 
-[问题 #3255](https://github.com/graphistry/pygraphistry/issues/3255)　↗ [修复与回归测试 · PR #3256](https://github.com/graphistry/pygraphistry/pull/3256)
+> **273 → 42 毫秒**　我在图里另加了一条不相连的长链（8,192 个节点），对比逐次扫描边表和复用有效邻接索引的耗时。这是 Windows 上用 pandas 直接调用 `collapse()` 的本地对照结果，取 7 次热运行的中位数。
+>
+> [复现问题](https://github.com/graphistry/pygraphistry/issues/3255)　·　[对照数据与测试](https://github.com/graphistry/pygraphistry/pull/3256#issuecomment-8207654775)
 
 <a id="diagram"></a>
-#### 02　Drawpyo　`Python`　`draw.io`
 
-**从邻接表生成可编辑的流程图。**
+### [Drawpyo](https://github.com/XMCesari/drawpyo/pull/187)　从邻接表到流程图
 
-`GraphDiagram.from_adjacency_list()` 保留已有节点的样式和位置。遇到环、孤立节点或只作为终点出现的节点，也能生成图。需要重新排版时再调用 `auto_layout()`。
+把这张邻接表交给 `GraphDiagram.from_adjacency_list()`，就能生成可编辑的 draw.io 图。`a` 和 `b` 互相连接，`c` 单独保留。
 
-[需求 #84](https://github.com/XMCesari/drawpyo/issues/84)　↗ [图布局与连线 · PR #187](https://github.com/XMCesari/drawpyo/pull/187)
+```python
+{a: [b], b: [a], c: []}
+```
+
+节点沿用原来的样式和位置，需要重新排版时再调用 `auto_layout()`。
+
+[设计需求 #84](https://github.com/XMCesari/drawpyo/issues/84)　·　[实现与测试 #187](https://github.com/XMCesari/drawpyo/pull/187/files)
 
 <a id="shell"></a>
-#### 03　Xonsh　`Shell`　`Python`
 
-**让命令别名原样返回执行结果。**
+### 工具与文档
 
-用 `pipeline.multi` 一次取回标准输出、标准错误和退出码。这样，别名在转发失败结果时也能保留诊断信息。
+- **[Jupyter nbviewer](https://github.com/jupyter/nbviewer/pull/1141)**　让 `feature/x` 里的斜杠留在分支名里，点开笔记本时不会误入 `x` 目录。
+- **[Xonsh](https://github.com/xonsh/xonsh/pull/6733)**　用 `pipeline.multi` 一次传回标准输出、标准错误和退出码，让命令别名保留失败时的诊断信息。[原需求](https://github.com/xonsh/xonsh/issues/6683)
+- **[python-graphblas](https://github.com/python-graphblas/python-graphblas/pull/782)**　给 API 文档加上可跳转的方法摘要，逐一核对了 92 个链接。
 
-[需求 #6683](https://github.com/xonsh/xonsh/issues/6683)　↗ [管道接口与测试 · PR #6733](https://github.com/xonsh/xonsh/pull/6733)
+## 实验笔记 · Lab notes
+
+**[CairoSVG](https://github.com/Kozea/CairoSVG/issues/461#issuecomment-8189788001)**　旧版 Inkscape 文件里的文字框为什么变成了黑块？跳过 `flowRoot` 子树后，黑块消失了，281 张回归测试图与原图逐像素一致。已在 issue 分享修复分支，尚未提交 PR。
 
 <a id="viz"></a>
-#### 04　Vega-Altair　`Vega-Lite`　`pandas`
 
-**不用计算角度，怎样画出旋转的向量场？**
-
-每个向量只用起点和终点两行数据。`mark_trail()` 让线条从粗到细表示方向，长度和颜色表示速度。两种 Altair 写法生成相同的图表，6 项图库测试通过。
-
-[示例需求 #2995](https://github.com/vega/altair/issues/2995)　↗ [向量场示例 · PR #4356](https://github.com/vega/altair/pull/4356)
+**[Vega-Altair](https://github.com/vega/altair/pull/4356)**　用 `mark_trail()` 画向量场，让线条从粗到细表示方向，省去角度计算。图库已有类似图例，提案已关闭，未合并。[查看示例代码](https://github.com/vega/altair/pull/4356/files)
 
 ---
 
-[查看全部公开 PR](https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests)　·　[浏览代码仓库](https://github.com/weiyijie24?tab=repositories)
+[全部公开 PR](https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests)　·　[代码仓库](https://github.com/weiyijie24?tab=repositories)
