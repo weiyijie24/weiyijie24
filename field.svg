@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="title">
+  <title id="title">weiyijie24 · Python, graphs and tools</title>
+  <defs>
+    <linearGradient id="sea" x2="1" y2=".28">
+      <stop stop-color="#091328"/><stop offset=".55" stop-color="#12244a"/><stop offset="1" stop-color="#083c49"/>
+    </linearGradient>
+    <linearGradient id="wave" x2="1" y2="0">
+      <stop stop-color="#859bff" stop-opacity="0"/><stop offset=".36" stop-color="#879cff"/><stop offset=".76" stop-color="#4de3d0"/><stop offset="1" stop-color="#93ffde"/>
+    </linearGradient>
+    <linearGradient id="route" x2="1" y2="0">
+      <stop stop-color="#a9bdff"/><stop offset=".52" stop-color="#e6f7ff"/><stop offset="1" stop-color="#55f6cc"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.3" fill="#a1d7ff" opacity=".25"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="284" rx="24"/></clipPath>
+    <path id="curve" d="M360 324C580 314 716 64 880 142S1100 226 1268 -42"/>
+    <g id="bundle">
+      <use xlink:href="#curve"/>
+      <use xlink:href="#curve" transform="rotate(1 885 144)"/>
+      <use xlink:href="#curve" transform="rotate(2 885 144)"/>
+      <use xlink:href="#curve" transform="rotate(3 885 144)"/>
+      <use xlink:href="#curve" transform="rotate(4 885 144)"/>
+      <use xlink:href="#curve" transform="rotate(5 885 144)"/>
+    </g>
+    <g id="fan">
+      <use xlink:href="#bundle" transform="rotate(-18 885 144)"/>
+      <use xlink:href="#bundle" transform="rotate(-12 885 144)"/>
+      <use xlink:href="#bundle" transform="rotate(-6 885 144)"/>
+      <use xlink:href="#bundle"/>
+      <use xlink:href="#bundle" transform="rotate(6 885 144)"/>
+      <use xlink:href="#bundle" transform="rotate(12 885 144)"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="284" fill="url(#sea)"/>
+    <path d="M576 0H1200V284H576Z" fill="url(#dots)"/>
+    <g fill="none" stroke="url(#wave)" stroke-width="1.25">
+      <use xlink:href="#fan" opacity=".55"/>
+      <use xlink:href="#fan" transform="translate(10 304) scale(1 -1)" opacity=".23"/>
+    </g>
+    <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+      <text x="62" y="151" fill="#f2f7ff" font-size="96" font-weight="750" letter-spacing="-4">weiyijie<tspan fill="#68efd5">24</tspan></text>
+      <text x="69" y="216" fill="#c6dafb" font-family="ui-monospace, Consolas, monospace" font-size="30" font-weight="600" letter-spacing="2.4">PYTHON <tspan fill="#68efd5">/</tspan> GRAPHS <tspan fill="#68efd5">/</tspan> TOOLS</text>
+    </g>
+    <g fill="none" stroke-linejoin="round">
+      <path d="M662 72L772 211 870 94 968 211 1090 59" stroke="#0e223e" stroke-width="14"/>
+      <path d="M662 72L772 211 870 94 968 211 1090 59" stroke="url(#route)" stroke-width="6"/>
+    </g>
+    <g stroke="#0d233f" stroke-width="6">
+      <circle cx="662" cy="72" r="15" fill="#a6bbff"/>
+      <circle cx="772" cy="211" r="15" fill="#c1d5ff"/>
+      <circle cx="870" cy="94" r="15" fill="#eefaff"/>
+      <circle cx="968" cy="211" r="15" fill="#82ebeb"/>
+      <circle cx="1090" cy="59" r="17" fill="#64ffd3"/>
+    </g>
+    <circle cx="1090" cy="59" r="25" fill="none" stroke="#64ffd3" stroke-width="2" opacity=".8"/>
+  </g>
+</svg>
