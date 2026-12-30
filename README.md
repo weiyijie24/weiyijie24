@@ -29,7 +29,7 @@ I like turning tricky bugs into small, reproducible tests.
 
 <a id="graph"></a>
 
-### [PyGraphistry](https://github.com/graphistry/pygraphistry/pull/3256)　线程锁之谜
+### [PyGraphistry](https://github.com/graphistry/pygraphistry/pull/3256)　已合并 · 线程锁之谜
 
 只有两个节点、一条边，为什么 `collapse()` 会报线程锁错误？它试图复制整个图对象，连数据库连接里的锁也没放过。我的改动只复制要修改的两张表，保留原会话。
 
