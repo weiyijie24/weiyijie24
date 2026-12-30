@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-labelledby="title desc">
+  <title id="title">Two trees with the same degree sequence</title>
+  <desc id="desc">The three branches from the double-ringed node have lengths 1, 1, 3 on the left and 1, 2, 2 on the right. The orange leaf changes position.</desc>
+  <style>
+    .panel{fill:#eff5ff}.right{fill:#e8f8f5}.edge{stroke:#506d90}.node{fill:#fff;stroke:#335479}
+    .root{fill:#204c99;stroke:#204c99}.rightRoot{fill:#006e69;stroke:#006e69}
+    .last{fill:#ffb765;stroke:#884319}.grid{fill:#264972;opacity:.15}
+    @media (prefers-color-scheme:dark){
+      .panel{fill:#14223c}.right{fill:#0c302f}.edge{stroke:#89a9c6}.node{fill:#193451;stroke:#c7e0ff}
+      .root{fill:#9dbdff;stroke:#9dbdff}.rightRoot{fill:#61efd7;stroke:#61efd7}
+      .last{fill:#ffb765;stroke:#ffe3b6}.grid{fill:#c7dfff;opacity:.19}
+    }
+  </style>
+  <defs>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle class="grid" cx="15" cy="15" r="1.7"/>
+    </pattern>
+    <g id="frame">
+      <path d="M116 50L204 123 116 196M204 123H396" class="edge" stroke-width="6" fill="none"/>
+      <g class="node" stroke-width="5">
+        <circle cx="116" cy="50" r="16"/><circle cx="116" cy="196" r="16"/>
+        <circle cx="300" cy="123" r="16"/><circle cx="396" cy="123" r="16"/>
+      </g>
+      <circle cx="204" cy="123" r="18" stroke="none"/>
+      <circle cx="204" cy="123" r="29" fill="none" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect class="panel" width="590" height="246" rx="20"/>
+  <rect class="right" x="610" width="590" height="246" rx="20"/>
+  <rect width="590" height="246" rx="20" fill="url(#dots)"/>
+  <rect x="610" width="590" height="246" rx="20" fill="url(#dots)"/>
+  <g>
+    <path class="edge" d="M396 123H492" stroke-width="6"/>
+    <use xlink:href="#frame" class="root"/>
+    <circle class="last" cx="492" cy="123" r="17" stroke-width="5"/>
+  </g>
+  <g transform="translate(610 0)">
+    <path class="edge" d="M202 50H114" stroke-width="6"/>
+    <use xlink:href="#frame" class="rightRoot" transform="translate(86 0)"/>
+    <circle class="last" cx="114" cy="50" r="17" stroke-width="5"/>
+  </g>
+</svg>
