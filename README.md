@@ -3,7 +3,7 @@
 **你好 👋**　我喜欢用几行代码复现一个棘手的 bug，再写个测试，防止它悄悄回来。<br>
 I like turning tricky bugs into small, reproducible tests.
 
-<sub><a href="#merged">已合并贡献</a> · <a href="#open">待审提案</a> · <a href="#lab">实验笔记</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
+<sub><a href="#user-content-merged">已合并贡献</a> · <a href="#user-content-open">待审提案</a> · <a href="#user-content-lab">实验笔记</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
 
 ## 这两棵树一样吗？
 
@@ -11,7 +11,7 @@ I like turning tricky bugs into small, reproducible tests.
 
 **只移动节点，不改连线，能让它们完全重合吗？**
 
-![左图 Tree A 从双圈节点伸出的三条分支分别长 1、1、3 条边，右图 Tree B 分别长 1、2、2 条边。](./trees.svg)
+![左图从双圈节点伸出的三条分支分别长 1、1、3 条边，右图分别长 1、2、2 条边。](./trees.svg)
 
 <details>
 <summary><strong>展开答案</strong>　·　从双圈节点看起</summary>
@@ -27,11 +27,13 @@ I like turning tricky bugs into small, reproducible tests.
 
 </details>
 
+<a id="开源贡献--open-prs"></a>
 <a id="merged"></a>
 
 ## 已合并贡献 · Merged Contributions
 
 <a id="graph"></a>
+<a id="pygraphistry已合并--线程锁之谜"></a>
 
 ### [PyGraphistry #3256](https://github.com/graphistry/pygraphistry/pull/3256)　·　已合并　·　线程锁之谜
 
@@ -43,11 +45,13 @@ I like turning tricky bugs into small, reproducible tests.
 
 ### [Leo Agent #561](https://github.com/shoaibyazdani/leo-agent/pull/561)　·　已合并　·　终端宽字符与字素簇折行
 
-Ink TUI 此前按 Unicode 码点数计算行宽并硬切长 token，导致中日韩宽字符与组合 emoji 撑破列宽、滚动行数与滚动条漂移，硬切还会拆碎字素簇。改动抽离基于 `Intl.Segmenter` 的字素簇与终端单元格宽度计算模块，统一折行与分隔线填充宽度，并修复了窄宽度下的循环问题。
+Ink TUI 此前按 Unicode 码点数计算行宽并硬切长 token，导致中日韩宽字符与组合 emoji 撑破列宽、滚动行数与滚动条漂移，硬切还会拆碎字素簇。改动抽离基于 `Intl.Segmenter` 的字素簇与终端单元格宽度计算模块，统一折行与分隔线填充宽度，即使列宽为 1，也能按完整字素继续折行。
 
-> **115/115 项回归测试通过**　覆盖宽字符列宽边界、组合标记 / ZWJ / 国旗 / 肤色字素簇完整性、Ink 实际渲染行数一致性与 ASCII 折行兼容。
+> **作者在 Windows 本地运行 ui-tui 测试，115/115 通过**　覆盖宽字符列宽边界、组合标记 / ZWJ / 国旗 / 肤色字素簇完整性、Ink 实际渲染行数一致性与 ASCII 折行兼容。
 >
 > [原问题 #554](https://github.com/shoaibyazdani/leo-agent/issues/554)　·　[改动与测试 #561](https://github.com/shoaibyazdani/leo-agent/pull/561)
+
+<a id="govex已合并--lsp-多行导入补全"></a>
 
 ### [GoVex #497](https://github.com/govex-go/govex/pull/497)　·　已合并　·　LSP 多行导入补全
 
@@ -58,6 +62,7 @@ Ink TUI 此前按 Unicode 码点数计算行宽并硬切长 token，导致中日
 ## 待审提案 · Open PRs
 
 <a id="diagram"></a>
+<a id="drawpyo从邻接表到流程图"></a>
 
 ### [Drawpyo #187](https://github.com/XMCesari/drawpyo/pull/187)　·　待审　·　从邻接表到流程图
 
@@ -72,6 +77,7 @@ Ink TUI 此前按 Unicode 码点数计算行宽并硬切长 token，导致中日
 [设计需求 #84](https://github.com/XMCesari/drawpyo/issues/84)　·　[实现与测试 #187](https://github.com/XMCesari/drawpyo/pull/187/files)
 
 <a id="shell"></a>
+<a id="工具与文档"></a>
 
 ### 工具、编译与文档
 
