@@ -1,90 +1,127 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="title desc">
   <title id="title">weiyijie24 · Python, graphs and tools</title>
-  <desc id="desc">A light/dark adaptive graph banner with flowing curves and connected nodes tracing a W on the right.</desc>
+  <desc id="desc">A light/dark adaptive graph banner with refined coordinate textures, flowing curves, and connected nodes tracing a W on the right.</desc>
   <style>
-    .bg-0 { stop-color: #f4f8ff; }
-    .bg-1 { stop-color: #edf4fb; }
-    .bg-2 { stop-color: #e4f6f3; }
-    .frame-stroke { stroke: #c6d8ec; }
-    .dot { fill: #2b5485; opacity: .16; }
+    .bg-0 { stop-color: #f6f9ff; }
+    .bg-1 { stop-color: #edf3fc; }
+    .bg-2 { stop-color: #e2f5f2; }
+    .glow-a { stop-color: #5b78e8; stop-opacity: .14; }
+    .glow-b { stop-color: #0e9f94; stop-opacity: .16; }
+    .glow-end { stop-opacity: 0; }
+    .frame-stroke { stroke: #c3d6ec; }
+    .inner-rim { stroke: #ffffff; opacity: .72; }
+    .grid-line { stroke: #3a6494; opacity: .07; }
+    .dot { fill: #2b5485; opacity: .18; }
+    .tick { stroke: #2b5485; opacity: .18; }
+    .orbit { stroke: #198c8a; opacity: .14; }
     .wave-0 { stop-color: #5b78e8; stop-opacity: 0; }
-    .wave-1 { stop-color: #506de0; }
-    .wave-2 { stop-color: #0e9f94; }
-    .wave-3 { stop-color: #2bc4a8; }
-    .fan-a { opacity: .44; }
-    .fan-b { opacity: .18; }
-    .title { fill: #0f1f38; }
-    .accent { fill: #0c7e78; }
+    .wave-1 { stop-color: #4f6de0; }
+    .wave-2 { stop-color: #0f9c92; }
+    .wave-3 { stop-color: #2cc2a7; }
+    .fan-a { opacity: .38; }
+    .fan-b { opacity: .15; }
+    .title { fill: #0e1e36; }
+    .accent { fill: #0a7a74; }
     .subtitle { fill: #334e70; }
-    .route-halo { stroke: #edf5fc; }
+    .bar-a { fill: #0a7a74; }
+    .bar-b { fill: #4f6de0; opacity: .6; }
+    .route-glow { stroke: #1aa8a0; opacity: .18; }
+    .route-halo { stroke: #eef5fc; }
     .route-0 { stop-color: #4d6ce0; }
     .route-1 { stop-color: #1f4f7f; }
-    .route-2 { stop-color: #0d9c8e; }
-    .node-ring { stroke: #f2f7fd; }
-    .n1 { fill: #5b7ce8; }
-    .n2 { fill: #4a8fd4; }
+    .route-2 { stop-color: #0c988a; }
+    .node-ring { stroke: #f5f9fe; }
+    .node-core { fill: #ffffff; opacity: .92; }
+    .n1 { fill: #5475e6; }
+    .n2 { fill: #3f84d1; }
     .n3 { fill: #1c3d68; }
-    .n4 { fill: #19a3a8; }
-    .n5 { fill: #0b8a7d; }
-    .pulse { stroke: #0d9c8e; opacity: .55; }
+    .n4 { fill: #179ea3; }
+    .n5 { fill: #0a8478; }
+    .pulse-a { stroke: #0c988a; opacity: .48; }
+    .pulse-b { stroke: #0c988a; opacity: .20; }
+    .branch { stroke: #3c699c; opacity: .24; }
+    .minor-node { fill: #ffffff; stroke: #4b7bb0; opacity: .68; }
 
     @media (prefers-color-scheme: dark) {
-      .bg-0 { stop-color: #091328; }
-      .bg-1 { stop-color: #12244a; }
-      .bg-2 { stop-color: #083c49; }
-      .frame-stroke { stroke: #223b63; }
+      .bg-0 { stop-color: #081224; }
+      .bg-1 { stop-color: #102142; }
+      .bg-2 { stop-color: #073440; }
+      .glow-a { stop-color: #5c7cff; stop-opacity: .24; }
+      .glow-b { stop-color: #38e4cc; stop-opacity: .22; }
+      .frame-stroke { stroke: #233c66; }
+      .inner-rim { stroke: #7fb4ff; opacity: .10; }
+      .grid-line { stroke: #8fc8ff; opacity: .065; }
       .dot { fill: #a1d7ff; opacity: .22; }
+      .tick { stroke: #9ed2ff; opacity: .22; }
+      .orbit { stroke: #64ffd3; opacity: .16; }
       .wave-0 { stop-color: #859bff; stop-opacity: 0; }
-      .wave-1 { stop-color: #879cff; }
-      .wave-2 { stop-color: #4de3d0; }
-      .wave-3 { stop-color: #93ffde; }
-      .fan-a { opacity: .55; }
-      .fan-b { opacity: .22; }
-      .title { fill: #f2f7ff; }
-      .accent { fill: #68efd5; }
+      .wave-1 { stop-color: #889dff; }
+      .wave-2 { stop-color: #4ce2cf; }
+      .wave-3 { stop-color: #96ffe0; }
+      .fan-a { opacity: .46; }
+      .fan-b { opacity: .18; }
+      .title { fill: #f3f8ff; }
+      .accent { fill: #67f0d5; }
       .subtitle { fill: #c6dafb; }
-      .route-halo { stroke: #0e223e; }
+      .bar-a { fill: #67f0d5; }
+      .bar-b { fill: #8ba8ff; opacity: .7; }
+      .route-glow { stroke: #55f6cc; opacity: .20; }
+      .route-halo { stroke: #0d213d; }
       .route-0 { stop-color: #a9bdff; }
       .route-1 { stop-color: #e6f7ff; }
       .route-2 { stop-color: #55f6cc; }
-      .node-ring { stroke: #0d233f; }
+      .node-ring { stroke: #0c213c; }
+      .node-core { fill: #0a1b33; opacity: .55; }
       .n1 { fill: #a6bbff; }
       .n2 { fill: #c1d5ff; }
       .n3 { fill: #eefaff; }
-      .n4 { fill: #82ebeb; }
+      .n4 { fill: #7cebeb; }
       .n5 { fill: #64ffd3; }
-      .pulse { stroke: #64ffd3; opacity: .78; }
+      .pulse-a { stroke: #64ffd3; opacity: .68; }
+      .pulse-b { stroke: #64ffd3; opacity: .26; }
+      .branch { stroke: #8cbfff; opacity: .26; }
+      .minor-node { fill: #0d2240; stroke: #8ec9ff; opacity: .72; }
     }
   </style>
   <defs>
-    <linearGradient id="sea" x2="1" y2=".28">
+    <linearGradient id="sea" x2="1" y2=".32">
       <stop class="bg-0"/>
-      <stop offset=".55" class="bg-1"/>
+      <stop offset=".56" class="bg-1"/>
       <stop offset="1" class="bg-2"/>
     </linearGradient>
+    <radialGradient id="haloLeft" cx=".14" cy=".18" r=".52">
+      <stop class="glow-a"/>
+      <stop offset="1" class="glow-a glow-end"/>
+    </radialGradient>
+    <radialGradient id="haloRight" cx=".88" cy=".24" r=".46">
+      <stop class="glow-b"/>
+      <stop offset="1" class="glow-b glow-end"/>
+    </radialGradient>
     <linearGradient id="wave" x2="1" y2="0">
       <stop class="wave-0"/>
-      <stop offset=".36" class="wave-1"/>
+      <stop offset=".38" class="wave-1"/>
       <stop offset=".76" class="wave-2"/>
       <stop offset="1" class="wave-3"/>
     </linearGradient>
     <linearGradient id="route" x2="1" y2="0">
       <stop class="route-0"/>
-      <stop offset=".52" class="route-1"/>
+      <stop offset=".50" class="route-1"/>
       <stop offset="1" class="route-2"/>
     </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path class="grid-line" d="M48 0H0V48" fill="none" stroke-width="1"/>
+    </pattern>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle class="dot" cx="12" cy="12" r="1.25"/>
+      <circle class="dot" cx="12" cy="12" r="1.2"/>
     </pattern>
     <clipPath id="frame"><rect width="1200" height="284" rx="22"/></clipPath>
-    <path id="curve" d="M360 324C580 314 716 64 880 142S1100 226 1268 -42"/>
+    <path id="curve" d="M380 326C596 310 726 68 884 142S1104 224 1272 -40"/>
     <g id="bundle">
       <use xlink:href="#curve"/>
-      <use xlink:href="#curve" transform="rotate(1 885 144)"/>
-      <use xlink:href="#curve" transform="rotate(2 885 144)"/>
-      <use xlink:href="#curve" transform="rotate(3 885 144)"/>
-      <use xlink:href="#curve" transform="rotate(4 885 144)"/>
-      <use xlink:href="#curve" transform="rotate(5 885 144)"/>
+      <use xlink:href="#curve" transform="rotate(1.1 885 144)"/>
+      <use xlink:href="#curve" transform="rotate(2.2 885 144)"/>
+      <use xlink:href="#curve" transform="rotate(3.3 885 144)"/>
+      <use xlink:href="#curve" transform="rotate(4.4 885 144)"/>
     </g>
     <g id="fan">
       <use xlink:href="#bundle" transform="rotate(-18 885 144)"/>
@@ -97,27 +134,59 @@
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1200" height="284" fill="url(#sea)"/>
+    <rect width="1200" height="284" fill="url(#haloLeft)"/>
+    <rect width="1200" height="284" fill="url(#haloRight)"/>
+    <path d="M540 0H1200V284H540Z" fill="url(#grid)"/>
     <path d="M560 0H1200V284H560Z" fill="url(#dots)"/>
-    <g fill="none" stroke="url(#wave)" stroke-width="1.25">
+    <g class="tick" stroke-width="1.5" stroke-linecap="round">
+      <path d="M62 246H82M90 246H98"/>
+      <path d="M1142 36V52M1134 44H1150"/>
+      <path d="M614 238V248M609 243H619"/>
+    </g>
+    <circle class="orbit" cx="1090" cy="61" r="64" fill="none" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <g fill="none" stroke="url(#wave)" stroke-width="1.2">
       <use xlink:href="#fan" class="fan-a"/>
-      <use xlink:href="#fan" transform="translate(10 304) scale(1 -1)" class="fan-b"/>
+      <use xlink:href="#fan" transform="translate(12 308) scale(1 -1)" class="fan-b"/>
+    </g>
+    <g class="branch" fill="none" stroke-width="1.75" stroke-linecap="round">
+      <path d="M662 74L606 36M662 74L620 144M772 211L708 242M870 96L934 38M968 211L1038 240M1090 61L1158 106"/>
+    </g>
+    <g class="minor-node" stroke-width="2">
+      <circle cx="606" cy="36" r="4.5"/>
+      <circle cx="620" cy="144" r="4"/>
+      <circle cx="708" cy="242" r="4.5"/>
+      <circle cx="934" cy="38" r="4"/>
+      <circle cx="1038" cy="240" r="4.5"/>
+      <circle cx="1158" cy="106" r="4"/>
     </g>
     <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-      <text class="title" x="62" y="151" font-size="96" font-weight="750" letter-spacing="-4">weiyijie<tspan class="accent">24</tspan></text>
-      <text class="subtitle" x="69" y="216" font-family="ui-monospace, Consolas, monospace" font-size="30" font-weight="600" letter-spacing="2.4">PYTHON <tspan class="accent">/</tspan> GRAPHS <tspan class="accent">/</tspan> TOOLS</text>
+      <rect class="bar-a" x="69" y="54" width="38" height="4.5" rx="2.25"/>
+      <rect class="bar-b" x="115" y="54" width="16" height="4.5" rx="2.25"/>
+      <text class="title" x="62" y="152" font-size="94" font-weight="750" letter-spacing="-3.8">weiyijie<tspan class="accent">24</tspan></text>
+      <text class="subtitle" x="69" y="214" font-family="ui-monospace, Consolas, monospace" font-size="28" font-weight="600" letter-spacing="2.4">PYTHON <tspan class="accent">/</tspan> GRAPHS <tspan class="accent">/</tspan> TOOLS</text>
     </g>
     <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path class="route-glow" d="M662 74L772 211 870 96 968 211 1090 61" stroke-width="24"/>
       <path class="route-halo" d="M662 74L772 211 870 96 968 211 1090 61" stroke-width="14"/>
-      <path d="M662 74L772 211 870 96 968 211 1090 61" stroke="url(#route)" stroke-width="6"/>
+      <path d="M662 74L772 211 870 96 968 211 1090 61" stroke="url(#route)" stroke-width="6.5"/>
     </g>
     <g class="node-ring" stroke-width="5.5">
       <circle class="n1" cx="662" cy="74" r="14"/>
       <circle class="n2" cx="772" cy="211" r="14"/>
       <circle class="n3" cx="870" cy="96" r="14"/>
       <circle class="n4" cx="968" cy="211" r="14"/>
-      <circle class="n5" cx="1090" cy="61" r="16"/>
+      <circle class="n5" cx="1090" cy="61" r="16.5"/>
     </g>
-    <circle class="pulse" cx="1090" cy="61" r="25" fill="none" stroke-width="2"/>
+    <g class="node-core">
+      <circle cx="662" cy="74" r="4.5"/>
+      <circle cx="772" cy="211" r="4.5"/>
+      <circle cx="870" cy="96" r="4.5"/>
+      <circle cx="968" cy="211" r="4.5"/>
+      <circle cx="1090" cy="61" r="5.5"/>
+    </g>
+    <circle class="pulse-a" cx="1090" cy="61" r="26" fill="none" stroke-width="2"/>
+    <circle class="pulse-b" cx="1090" cy="61" r="38" fill="none" stroke-width="1.5"/>
   </g>
+  <rect class="inner-rim" x="2" y="2" width="1196" height="280" rx="20" fill="none" stroke-width="1"/>
   <rect class="frame-stroke" x="0.75" y="0.75" width="1198.5" height="282.5" rx="21.25" fill="none" stroke-width="1.5"/>
 </svg>

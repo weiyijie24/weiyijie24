@@ -32,6 +32,13 @@ I like turning tricky bugs into small, reproducible tests.
 
 ## 已合并贡献 · Merged Contributions
 
+| 项目 | 领域 | 核心问题与结果 |
+| :--- | :--- | :--- |
+| [PyGraphistry #3256](https://github.com/graphistry/pygraphistry/pull/3256) | 图计算 · 性能 | 修复 `collapse()` 拷贝连接锁；8,192 节点本地对照耗时 **273 → 42 毫秒** |
+| [Leo Agent #561](https://github.com/shoaibyazdani/leo-agent/pull/561) | 终端 UI · 排版 | 基于 `Intl.Segmenter` 按字素簇与显示列宽折行；Windows 本地 **115/115 通过** |
+| [SQLAlchemy-CUBRID #1541](https://github.com/cubrid-lab/sqlalchemy-cubrid/pull/1541) | 数据库方言 · Alembic | 括号深度扫描忽略引号内字面量；162 项离线回归与 CUBRID 11.4 实库 CI 全绿 |
+| [GoVex #497](https://github.com/govex-go/govex/pull/497) | 语言服务 · LSP | 支持多行 `from ... use/export` 补全与自动导入；关闭 [#496](https://github.com/govex-go/govex/issues/496) |
+
 <a id="graph"></a>
 <a id="pygraphistry已合并--线程锁之谜"></a>
 
@@ -50,6 +57,14 @@ Ink TUI 此前按 Unicode 码点数计算行宽并硬切长 token，导致中日
 > **作者在 Windows 本地运行 ui-tui 测试，115/115 通过**　覆盖宽字符列宽边界、组合标记 / ZWJ / 国旗 / 肤色字素簇完整性、Ink 实际渲染行数一致性与 ASCII 折行兼容。
 >
 > [原问题 #554](https://github.com/shoaibyazdani/leo-agent/issues/554)　·　[改动与测试 #561](https://github.com/shoaibyazdani/leo-agent/pull/561)
+
+### [SQLAlchemy-CUBRID #1541](https://github.com/cubrid-lab/sqlalchemy-cubrid/pull/1541)　·　已合并　·　引号感知的索引过滤条件对比
+
+Alembic 对比带过滤条件的索引时，误把单引号字符串字面量里的括号当成表达式括号，导致过滤条件判定不一致。我在 `CubridImpl._normalize_index_sql` 中实现引号感知的括号深度扫描，忽略字符串内括号（含 `''` 转义），并仅在整段表达式首尾配对时剥离外层括号。162 项离线 Alembic 回归与上游 CUBRID 11.4 实库 CI 全绿，合并提交 `46cb95fb`（2026-12-31 23:09 UTC+8）已关闭 [#1532](https://github.com/cubrid-lab/sqlalchemy-cubrid/issues/1532)。
+
+> **162 项离线 Alembic 回归与 CUBRID 11.4 实库 CI 全绿**　覆盖单引号内的 `)` / `(`、双单引号转义、大小写保留与真实分组表达式对比。
+>
+> [原问题 #1532](https://github.com/cubrid-lab/sqlalchemy-cubrid/issues/1532)　·　[合并提交 46cb95fb](https://github.com/cubrid-lab/sqlalchemy-cubrid/commit/46cb95fb79ce8f1133480df1859bf3f5c50ff101)
 
 <a id="govex已合并--lsp-多行导入补全"></a>
 
@@ -81,11 +96,11 @@ Ink TUI 此前按 Unicode 码点数计算行宽并硬切长 token，导致中日
 
 ### 工具、编译与文档
 
+- **[tsoa #1979](https://github.com/lukeautry/tsoa/pull/1979)**　·　待审 — 在 `TypeResolver.resolveWrittenUnion` 复用 `isRefType`，消除 `Entity | Promise<Entity>` 联合类型在元数据、路由校验模型与 Swagger 2.0 中的重复引用。[原问题 #775](https://github.com/lukeautry/tsoa/issues/775)
+- **[sqlalchemy-cubrid #1540](https://github.com/cubrid-lab/sqlalchemy-cubrid/pull/1540)**　·　待审 — 按数据库列名匹配 `MERGE` 插入简写。
 - **[Jupyter nbviewer #1141](https://github.com/jupyter/nbviewer/pull/1141)**　·　待审 — 让 `feature/x` 里的斜杠留在分支名里，点开笔记本时不会误入 `x` 目录。
 - **[Xonsh #6733](https://github.com/xonsh/xonsh/pull/6733)**　·　待审 — 用 `pipeline.multi` 一次传回标准输出、标准错误和退出码，让命令别名保留失败时的诊断信息。[原需求 #6683](https://github.com/xonsh/xonsh/issues/6683)
 - **[python-graphblas #782](https://github.com/python-graphblas/python-graphblas/pull/782)**　·　待审 — 给 API 文档加上可跳转的方法摘要，逐一核对了 92 个链接。
-- **[sqlalchemy-cubrid #1540](https://github.com/cubrid-lab/sqlalchemy-cubrid/pull/1540)**　·　待审 — 按数据库列名匹配 `MERGE` 插入简写。
-- **[sqlalchemy-cubrid #1541](https://github.com/cubrid-lab/sqlalchemy-cubrid/pull/1541)**　·　待审 — 比较索引时忽略引号内过滤条件中的括号。
 
 <a id="lab"></a>
 
