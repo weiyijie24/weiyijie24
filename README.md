@@ -5,6 +5,8 @@ I like turning tricky bugs into small, reproducible tests.
 
 <sub><a href="#user-content-merged">已合并贡献</a> · <a href="#user-content-open">待审提案</a> · <a href="#user-content-lab">实验笔记</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
 
+![工程方向：图计算与性能、终端与 UI、SQL 与编译器、类型与工具链](./focus-strip.svg)
+
 ## 这两棵树一样吗？
 
 我在 [NetworkX 的教程提案](https://github.com/networkx/nx-guides/pull/163)（待审）里画了两棵树。它们各有 6 个节点、5 条边，只有橙色叶子接的位置不同。
@@ -45,6 +47,8 @@ I like turning tricky bugs into small, reproducible tests.
 ### [PyGraphistry #3256](https://github.com/graphistry/pygraphistry/pull/3256)　·　已合并　·　线程锁之谜
 
 只有两个节点、一条边，为什么 `collapse()` 会报线程锁错误？它试图复制整个图对象，连数据库连接里的锁也没放过。我的改动只复制要修改的两张表，保留原会话。
+
+![PyGraphistry #3256 本地性能对照：8,192 节点 collapse() 耗时从 273 ms 降至 42 ms，提速约 6.5 倍](./pygraphistry-bench.svg)
 
 > **273 → 42 毫秒**　我在图里另加了一条不相连的长链（8,192 个节点），对比逐次扫描边表和复用有效邻接索引的耗时。这是 Windows 上用 pandas 直接调用 `collapse()` 的本地对照结果，取 7 次热运行的中位数。
 >
@@ -96,6 +100,7 @@ Alembic 对比带过滤条件的索引时，误把单引号字符串字面量里
 
 ### 工具、编译与文档
 
+- **[RedCell #1430](https://github.com/martian56/redcell/pull/1430)**　·　待审 — 在 `scripts/sync_provider_catalog.py` 新增 `kept_reason()` 与 `build_with_reasons()`，模型目录同步时对沿用旧列表的 provider 明确打印保留原因（缺席、空列表、全部弃用或无可用模型）。[原问题 #1042](https://github.com/martian56/redcell/issues/1042)
 - **[tsoa #1979](https://github.com/lukeautry/tsoa/pull/1979)**　·　待审 — 在 `TypeResolver.resolveWrittenUnion` 复用 `isRefType`，消除 `Entity | Promise<Entity>` 联合类型在元数据、路由校验模型与 Swagger 2.0 中的重复引用。[原问题 #775](https://github.com/lukeautry/tsoa/issues/775)
 - **[sqlalchemy-cubrid #1540](https://github.com/cubrid-lab/sqlalchemy-cubrid/pull/1540)**　·　待审 — 按数据库列名匹配 `MERGE` 插入简写。
 - **[Jupyter nbviewer #1141](https://github.com/jupyter/nbviewer/pull/1141)**　·　待审 — 让 `feature/x` 里的斜杠留在分支名里，点开笔记本时不会误入 `x` 目录。
