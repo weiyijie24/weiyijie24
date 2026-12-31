@@ -1,22 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232" role="img" aria-labelledby="title desc">
   <title id="title">weiyijie24 · Open source — connected nodes tracing a W</title>
+  <desc id="desc">A light/dark adaptive compact banner with connected graph nodes forming a W.</desc>
+  <style>
+    .bg-0 { stop-color: #f3f7ff; }
+    .bg-1 { stop-color: #ebf3fc; }
+    .bg-2 { stop-color: #e3f5f3; }
+    .frame-stroke { stroke: #c6d8ec; }
+    .dot { fill: #2b5485; opacity: .16; }
+    .title { fill: #0f1f38; }
+    .accent { fill: #0c7e78; }
+    .subtitle { fill: #334e70; }
+    .mesh { stroke: #4b7cb3; opacity: .34; }
+    .minor-node { fill: #6694c9; }
+    .line-0 { stop-color: #4d6ce0; }
+    .line-1 { stop-color: #0d9c8e; }
+    .node-ring { stroke: #f2f7fd; }
+    .n1 { fill: #5b7ce8; }
+    .n3 { fill: #1c3d68; }
+    .n4 { fill: #19a3a8; }
+    .n5 { fill: #0b8a7d; }
+    .pulse { stroke: #0d9c8e; opacity: .55; }
+
+    @media (prefers-color-scheme: dark) {
+      .bg-0 { stop-color: #0b162d; }
+      .bg-1 { stop-color: #102848; }
+      .bg-2 { stop-color: #143f55; }
+      .frame-stroke { stroke: #223b63; }
+      .dot { fill: #b2ccff; opacity: .22; }
+      .title { fill: #f4f8ff; }
+      .accent { fill: #68f1d5; }
+      .subtitle { fill: #c4d9f9; }
+      .mesh { stroke: #90c8fa; opacity: .46; }
+      .minor-node { fill: #8cb9e7; }
+      .line-0 { stop-color: #8baaff; }
+      .line-1 { stop-color: #56f4d3; }
+      .node-ring { stroke: #122945; }
+      .n1 { fill: #9bbaff; }
+      .n3 { fill: #e7f5ff; }
+      .n4 { fill: #70e9dd; }
+      .n5 { fill: #67f6d3; }
+      .pulse { stroke: #67f6d3; opacity: .7; }
+    }
+  </style>
   <defs>
-    <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#0b162d"/><stop offset=".64" stop-color="#102848"/><stop offset="1" stop-color="#143f55"/></linearGradient>
-    <linearGradient id="line"><stop stop-color="#8baaff"/><stop offset="1" stop-color="#56f4d3"/></linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.1" fill="#b2ccff" opacity=".22"/></pattern>
+    <linearGradient id="bg" x2="1" y2=".35">
+      <stop class="bg-0"/>
+      <stop offset=".64" class="bg-1"/>
+      <stop offset="1" class="bg-2"/>
+    </linearGradient>
+    <linearGradient id="line">
+      <stop class="line-0"/>
+      <stop offset="1" class="line-1"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle class="dot" cx="12" cy="12" r="1.1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="232" rx="22"/></clipPath>
   </defs>
-  <rect width="1000" height="232" rx="22" fill="url(#bg)"/>
-  <path d="M493 0H978Q1000 0 1000 22V210Q1000 232 978 232H493Z" fill="url(#dots)"/>
-  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-    <text x="54" y="128" font-size="76" font-weight="700" letter-spacing="-3" fill="#f4f8ff">weiyijie<tspan fill="#68f1d5">24</tspan></text>
-    <text x="59" y="176" font-family="ui-monospace, Consolas, monospace" font-size="20" letter-spacing="3.5" fill="#c4d9f9">OPEN SOURCE</text>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="232" fill="url(#bg)"/>
+    <path d="M493 0H978Q1000 0 1000 22V210Q1000 232 978 232H493Z" fill="url(#dots)"/>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <text class="title" x="54" y="128" font-size="76" font-weight="700" letter-spacing="-3">weiyijie<tspan class="accent">24</tspan></text>
+      <text class="subtitle" x="59" y="176" font-family="ui-monospace, Consolas, monospace" font-size="20" letter-spacing="3.5">OPEN SOURCE</text>
+    </g>
+    <g class="mesh" stroke-width="1.5" fill="none">
+      <path d="M490 163L576 62 707 26 764 90 854 169 965 132 938 49 707 26 674 169 490 163 570 211 674 169 764 90 938 49 854 169 796 214 674 169 576 62 764 90"/>
+      <path d="M576 62L519 23M854 169L943 218M965 132L1000 99M490 163L457 111M938 49L987 7"/>
+    </g>
+    <g class="minor-node">
+      <circle cx="490" cy="163" r="5"/><circle cx="570" cy="211" r="4"/><circle cx="707" cy="26" r="5"/>
+      <circle cx="965" cy="132" r="5"/><circle cx="796" cy="214" r="4"/><circle cx="519" cy="23" r="3"/>
+      <circle cx="943" cy="218" r="3"/>
+    </g>
+    <path d="M576 62L674 169 764 90 854 169 938 49" stroke="url(#line)" stroke-width="7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+    <g class="node-ring" stroke-width="5">
+      <circle class="n1" cx="576" cy="62" r="12"/>
+      <circle class="n1" cx="674" cy="169" r="12"/>
+      <circle class="n3" cx="764" cy="90" r="12"/>
+      <circle class="n4" cx="854" cy="169" r="12"/>
+      <circle class="n5" cx="938" cy="49" r="13"/>
+    </g>
+    <circle class="pulse" cx="938" cy="49" r="21" fill="none" stroke-width="2"/>
   </g>
-  <g stroke="#90c8fa" stroke-width="1.5" fill="none" opacity=".46">
-    <path d="M490 163L576 62 707 26 764 90 854 169 965 132 938 49 707 26 674 169 490 163 570 211 674 169 764 90 938 49 854 169 796 214 674 169 576 62 764 90"/>
-    <path d="M576 62L519 23M854 169L943 218M965 132L1000 99M490 163L457 111M938 49L987 7"/>
-  </g>
-  <g fill="#8cb9e7"><circle cx="490" cy="163" r="5"/><circle cx="570" cy="211" r="4"/><circle cx="707" cy="26" r="5"/><circle cx="965" cy="132" r="5"/><circle cx="796" cy="214" r="4"/><circle cx="519" cy="23" r="3"/><circle cx="943" cy="218" r="3"/></g>
-  <path d="M576 62L674 169 764 90 854 169 938 49" stroke="url(#line)" stroke-width="7" fill="none" stroke-linejoin="round"/>
-  <g stroke="#122945" stroke-width="5" fill="#9bbaff"><circle cx="576" cy="62" r="12"/><circle cx="674" cy="169" r="12"/><circle cx="764" cy="90" r="12" fill="#e7f5ff"/><circle cx="854" cy="169" r="12" fill="#70e9dd"/><circle cx="938" cy="49" r="13" fill="#67f6d3"/></g>
-  <circle cx="938" cy="49" r="21" fill="none" stroke="#67f6d3" opacity=".7" stroke-width="2"/>
+  <rect class="frame-stroke" x="0.75" y="0.75" width="998.5" height="230.5" rx="21.25" fill="none" stroke-width="1.5"/>
 </svg>

@@ -1,19 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="title desc">
   <title id="title">weiyijie24 · Python, graphs and tools</title>
+  <desc id="desc">A light/dark adaptive graph banner with flowing curves and connected nodes tracing a W on the right.</desc>
+  <style>
+    .bg-0 { stop-color: #f4f8ff; }
+    .bg-1 { stop-color: #edf4fb; }
+    .bg-2 { stop-color: #e4f6f3; }
+    .frame-stroke { stroke: #c6d8ec; }
+    .dot { fill: #2b5485; opacity: .16; }
+    .wave-0 { stop-color: #5b78e8; stop-opacity: 0; }
+    .wave-1 { stop-color: #506de0; }
+    .wave-2 { stop-color: #0e9f94; }
+    .wave-3 { stop-color: #2bc4a8; }
+    .fan-a { opacity: .44; }
+    .fan-b { opacity: .18; }
+    .title { fill: #0f1f38; }
+    .accent { fill: #0c7e78; }
+    .subtitle { fill: #334e70; }
+    .route-halo { stroke: #edf5fc; }
+    .route-0 { stop-color: #4d6ce0; }
+    .route-1 { stop-color: #1f4f7f; }
+    .route-2 { stop-color: #0d9c8e; }
+    .node-ring { stroke: #f2f7fd; }
+    .n1 { fill: #5b7ce8; }
+    .n2 { fill: #4a8fd4; }
+    .n3 { fill: #1c3d68; }
+    .n4 { fill: #19a3a8; }
+    .n5 { fill: #0b8a7d; }
+    .pulse { stroke: #0d9c8e; opacity: .55; }
+    .chip-bg { fill: #e2edf9; stroke: #c3d5ea; }
+    .chip-text { fill: #2e4b70; }
+
+    @media (prefers-color-scheme: dark) {
+      .bg-0 { stop-color: #091328; }
+      .bg-1 { stop-color: #12244a; }
+      .bg-2 { stop-color: #083c49; }
+      .frame-stroke { stroke: #223b63; }
+      .dot { fill: #a1d7ff; opacity: .22; }
+      .wave-0 { stop-color: #859bff; stop-opacity: 0; }
+      .wave-1 { stop-color: #879cff; }
+      .wave-2 { stop-color: #4de3d0; }
+      .wave-3 { stop-color: #93ffde; }
+      .fan-a { opacity: .55; }
+      .fan-b { opacity: .22; }
+      .title { fill: #f2f7ff; }
+      .accent { fill: #68efd5; }
+      .subtitle { fill: #c6dafb; }
+      .route-halo { stroke: #0e223e; }
+      .route-0 { stop-color: #a9bdff; }
+      .route-1 { stop-color: #e6f7ff; }
+      .route-2 { stop-color: #55f6cc; }
+      .node-ring { stroke: #0d233f; }
+      .n1 { fill: #a6bbff; }
+      .n2 { fill: #c1d5ff; }
+      .n3 { fill: #eefaff; }
+      .n4 { fill: #82ebeb; }
+      .n5 { fill: #64ffd3; }
+      .pulse { stroke: #64ffd3; opacity: .78; }
+      .chip-bg { fill: #12294d; stroke: #264873; }
+      .chip-text { fill: #b8d3f6; }
+    }
+  </style>
   <defs>
     <linearGradient id="sea" x2="1" y2=".28">
-      <stop stop-color="#091328"/><stop offset=".55" stop-color="#12244a"/><stop offset="1" stop-color="#083c49"/>
+      <stop class="bg-0"/>
+      <stop offset=".55" class="bg-1"/>
+      <stop offset="1" class="bg-2"/>
     </linearGradient>
     <linearGradient id="wave" x2="1" y2="0">
-      <stop stop-color="#859bff" stop-opacity="0"/><stop offset=".36" stop-color="#879cff"/><stop offset=".76" stop-color="#4de3d0"/><stop offset="1" stop-color="#93ffde"/>
+      <stop class="wave-0"/>
+      <stop offset=".36" class="wave-1"/>
+      <stop offset=".76" class="wave-2"/>
+      <stop offset="1" class="wave-3"/>
     </linearGradient>
     <linearGradient id="route" x2="1" y2="0">
-      <stop stop-color="#a9bdff"/><stop offset=".52" stop-color="#e6f7ff"/><stop offset="1" stop-color="#55f6cc"/>
+      <stop class="route-0"/>
+      <stop offset=".52" class="route-1"/>
+      <stop offset="1" class="route-2"/>
     </linearGradient>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1.3" fill="#a1d7ff" opacity=".25"/>
+      <circle class="dot" cx="12" cy="12" r="1.25"/>
     </pattern>
-    <clipPath id="frame"><rect width="1200" height="284" rx="24"/></clipPath>
+    <clipPath id="frame"><rect width="1200" height="284" rx="22"/></clipPath>
     <path id="curve" d="M360 324C580 314 716 64 880 142S1100 226 1268 -42"/>
     <g id="bundle">
       <use xlink:href="#curve"/>
@@ -34,26 +101,33 @@
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1200" height="284" fill="url(#sea)"/>
-    <path d="M576 0H1200V284H576Z" fill="url(#dots)"/>
+    <path d="M560 0H1200V284H560Z" fill="url(#dots)"/>
     <g fill="none" stroke="url(#wave)" stroke-width="1.25">
-      <use xlink:href="#fan" opacity=".55"/>
-      <use xlink:href="#fan" transform="translate(10 304) scale(1 -1)" opacity=".23"/>
+      <use xlink:href="#fan" class="fan-a"/>
+      <use xlink:href="#fan" transform="translate(10 304) scale(1 -1)" class="fan-b"/>
     </g>
-    <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-      <text x="62" y="151" fill="#f2f7ff" font-size="96" font-weight="750" letter-spacing="-4">weiyijie<tspan fill="#68efd5">24</tspan></text>
-      <text x="69" y="216" fill="#c6dafb" font-family="ui-monospace, Consolas, monospace" font-size="30" font-weight="600" letter-spacing="2.4">PYTHON <tspan fill="#68efd5">/</tspan> GRAPHS <tspan fill="#68efd5">/</tspan> TOOLS</text>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <text class="title" x="62" y="148" font-size="94" font-weight="750" letter-spacing="-3.8">weiyijie<tspan class="accent">24</tspan></text>
+      <text class="subtitle" x="68" y="204" font-family="ui-monospace, Consolas, monospace" font-size="25" font-weight="600" letter-spacing="2.2">PYTHON <tspan class="accent">/</tspan> GRAPHS <tspan class="accent">/</tspan> TOOLS</text>
+      <g font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.4">
+        <rect class="chip-bg" x="68" y="224" width="184" height="28" rx="14" stroke-width="1"/>
+        <text class="chip-text" x="160" y="242" text-anchor="middle">reproducible tests</text>
+        <rect class="chip-bg" x="262" y="224" width="174" height="28" rx="14" stroke-width="1"/>
+        <text class="chip-text" x="349" y="242" text-anchor="middle">minimal bug fixes</text>
+      </g>
     </g>
-    <g fill="none" stroke-linejoin="round">
-      <path d="M662 72L772 211 870 94 968 211 1090 59" stroke="#0e223e" stroke-width="14"/>
-      <path d="M662 72L772 211 870 94 968 211 1090 59" stroke="url(#route)" stroke-width="6"/>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path class="route-halo" d="M662 74L772 211 870 96 968 211 1090 61" stroke-width="14"/>
+      <path d="M662 74L772 211 870 96 968 211 1090 61" stroke="url(#route)" stroke-width="6"/>
     </g>
-    <g stroke="#0d233f" stroke-width="6">
-      <circle cx="662" cy="72" r="15" fill="#a6bbff"/>
-      <circle cx="772" cy="211" r="15" fill="#c1d5ff"/>
-      <circle cx="870" cy="94" r="15" fill="#eefaff"/>
-      <circle cx="968" cy="211" r="15" fill="#82ebeb"/>
-      <circle cx="1090" cy="59" r="17" fill="#64ffd3"/>
+    <g class="node-ring" stroke-width="5.5">
+      <circle class="n1" cx="662" cy="74" r="14"/>
+      <circle class="n2" cx="772" cy="211" r="14"/>
+      <circle class="n3" cx="870" cy="96" r="14"/>
+      <circle class="n4" cx="968" cy="211" r="14"/>
+      <circle class="n5" cx="1090" cy="61" r="16"/>
     </g>
-    <circle cx="1090" cy="59" r="25" fill="none" stroke="#64ffd3" stroke-width="2" opacity=".8"/>
+    <circle class="pulse" cx="1090" cy="61" r="25" fill="none" stroke-width="2"/>
   </g>
+  <rect class="frame-stroke" x="0.75" y="0.75" width="1198.5" height="282.5" rx="21.25" fill="none" stroke-width="1.5"/>
 </svg>
