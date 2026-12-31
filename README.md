@@ -37,6 +37,10 @@ I like turning tricky bugs into small, reproducible tests.
 >
 > [复现问题](https://github.com/graphistry/pygraphistry/issues/3255)　·　[对照数据与测试](https://github.com/graphistry/pygraphistry/pull/3256#issuecomment-8207654775)
 
+### [GoVex](https://github.com/govex-go/govex/pull/497)　已合并 · LSP 多行导入补全
+
+让多行 `from ... use/export` 语句也能完成补全与自动导入，并修复回退扫描和 H001 诊断范围。原问题 [#496](https://github.com/govex-go/govex/issues/496) 已由该 PR 关闭。
+
 <a id="diagram"></a>
 
 ### [Drawpyo](https://github.com/XMCesari/drawpyo/pull/187)　从邻接表到流程图
