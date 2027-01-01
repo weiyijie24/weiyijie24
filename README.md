@@ -3,17 +3,18 @@
 **你好 👋**　我喜欢用几行代码复现一个棘手的 bug，再写个测试，防止它悄悄回来。<br>
 I like turning tricky bugs into small, reproducible tests.
 
-<sub><a href="#user-content-merged">已合并 (8)</a> · <a href="#user-content-coauthored">共同署名 (1)</a> · <a href="#user-content-open">待审精选</a> · <a href="#user-content-lab">实验与归档</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
+<sub><a href="#user-content-merged">已合并 (9)</a> · <a href="#user-content-coauthored">共同署名 (1)</a> · <a href="#user-content-open">待审精选</a> · <a href="#user-content-lab">实验与归档</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
 
 ![工程方向：图计算与性能、终端与 UI、SQL 与编译器、类型与工具链](./focus-strip.svg)
 
 <a id="开源贡献--open-prs"></a>
 <a id="merged"></a>
 
-## 已合并贡献 · Merged (8)
+## 已合并贡献 · Merged (9)
 
-以下 8 个 PR 由我直接提交，均已获上游合并。
+以下 9 个 PR 由我直接提交，均已获上游合并。
 
+- **[flatten-js #369](https://github.com/alexbol99/flatten-js/pull/369)** — `ray_shoot()` 将按坐标容差与边端点 `equalTo()` 的点判为边界，修复顶点附近线段被误判为外部（关闭 [#368](https://github.com/alexbol99/flatten-js/issues/368)）；2027-01-01 合入 `master` · [`8e17bf16`](https://github.com/alexbol99/flatten-js/commit/8e17bf16d425180f3f4900e8c4dab370f32fad79)
 - **[dependency-watchdog #162](https://github.com/martinfrancois/dependency-watchdog/pull/162)** — 清理排除列表时按完整包名边界匹配注释，不再误删 `foo@1.2.30` 等保留项的说明。`src/prune.test.ts` 35/35 · [`fb87886c`](https://github.com/martinfrancois/dependency-watchdog/commit/fb87886c)
 - **[json-schema-faker #920](https://github.com/json-schema-faker/json-schema-faker/pull/920)** — 组合 schema 合并时保留 `propertyNames` 约束，避免生成非法键名。原 [#897](https://github.com/json-schema-faker/json-schema-faker/issues/897) 示例 **0/60 → 60/60** · [`d3b301a2`](https://github.com/json-schema-faker/json-schema-faker/commit/d3b301a2)
 - **[PyGraphistry #3256](https://github.com/graphistry/pygraphistry/pull/3256)** — 修复 `collapse()` 复制连接锁报错，改为只复制待改两张表并复用邻接索引。8,192 节点 **273 → 42 ms** · [`b5ca1a08`](https://github.com/graphistry/pygraphistry/commit/b5ca1a08)
@@ -43,7 +44,10 @@ I like turning tricky bugs into small, reproducible tests.
 <sub>[部分关联 #897](https://github.com/json-schema-faker/json-schema-faker/issues/897) · [PR #920](https://github.com/json-schema-faker/json-schema-faker/pull/920) · [合并提交 `d3b301a2`](https://github.com/json-schema-faker/json-schema-faker/commit/d3b301a2)</sub>
 
 <details>
-<summary><strong>展开其余 6 个已合并 PR 的技术细节</strong></summary>
+<summary><strong>展开其余 7 个已合并 PR 的技术细节</strong></summary>
+
+- **flatten-js #369　·　顶点附近点的边界判定**
+  `ray_shoot()` 除形状距离判定外，也检查点是否按 `Point.equalTo()` 等于候选边端点；这与逐坐标容差一致，避免顶点容差方框角落因欧氏距离略大于容差而漏判边界。回归覆盖方框四角、坐标越界、线段关系/包含和圆弧端点；PR 描述报告 940 项测试通过、构建成功。[原问题 #368](https://github.com/alexbol99/flatten-js/issues/368) · [PR #369](https://github.com/alexbol99/flatten-js/pull/369) · [`8e17bf16`](https://github.com/alexbol99/flatten-js/commit/8e17bf16d425180f3f4900e8c4dab370f32fad79)
 
 - **dependency-watchdog #162　·　注释按完整包名边界匹配**
   `src/prune.ts` 的 `removeEntries` 此前用 `l.includes(entry)` 判断行内注释，清理 `foo@1.2.3` 时会误删 `foo@1.2.30`、`foo@1.2.3-rc.1`、`other-foo@1.2.3` 和 `@scope/foo@1.2.3` 的说明。改动复用现有 `wholeName()` 做边界匹配，并补充回归测试。本地 Node v24.15.0 下 `src/prune.test.ts` 35/35、`typecheck` 与 6 项入口冒烟通过（Windows 全套存在与未改基线相同的 22 项 POSIX 环境失败）；合入提交 CI `test`、`check`、`remind`、`mirror` 均通过。[关闭 #109](https://github.com/martinfrancois/dependency-watchdog/issues/109) · [PR #162](https://github.com/martinfrancois/dependency-watchdog/pull/162) · [`fb87886c`](https://github.com/martinfrancois/dependency-watchdog/commit/fb87886c)
@@ -71,7 +75,7 @@ I like turning tricky bugs into small, reproducible tests.
 
 ## 共同署名合入 · Maintainer-Adapted (1)
 
-- **[mtth/avsc #541](https://github.com/mtth/avsc/pull/541) → [#548](https://github.com/mtth/avsc/pull/548)**（关闭 [#448](https://github.com/mtth/avsc/issues/448)）— 原提案 `#541` 提出在 `BlockDecoder` 未读完头部即遇 EOF 时抛出 header 错误；因仓库重构，维护者关闭 `#541` 并适配至 `#548` 合入（[`cb29b774`](https://github.com/mtth/avsc/commit/cb29b774)），提交含 `Co-authored-by: weiyijie24`。**未计入上方 8 个本人直接合入 PR。**
+- **[mtth/avsc #541](https://github.com/mtth/avsc/pull/541) → [#548](https://github.com/mtth/avsc/pull/548)**（关闭 [#448](https://github.com/mtth/avsc/issues/448)）— 原提案 `#541` 提出在 `BlockDecoder` 未读完头部即遇 EOF 时抛出 header 错误；因仓库重构，维护者关闭 `#541` 并适配至 `#548` 合入（[`cb29b774`](https://github.com/mtth/avsc/commit/cb29b774)），提交含 `Co-authored-by: weiyijie24`。**未计入上方 9 个本人直接合入 PR。**
 
 <a id="open"></a>
 
