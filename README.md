@@ -3,7 +3,7 @@
 **你好 👋**　我喜欢用几行代码复现一个棘手的 bug，再写个测试，防止它悄悄回来。<br>
 I like turning tricky bugs into small, reproducible tests.
 
-<sub><a href="#user-content-merged">已合并 (6)</a> · <a href="#user-content-coauthored">共同署名 (1)</a> · <a href="#user-content-open">待审 (6)</a> · <a href="#user-content-lab">实验与归档</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
+<sub><a href="#user-content-merged">已合并 (6)</a> · <a href="#user-content-coauthored">共同署名 (1)</a> · <a href="#user-content-open">待审精选</a> · <a href="#user-content-lab">实验与归档</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
 
 ![工程方向：图计算与性能、终端与 UI、SQL 与编译器、类型与工具链](./focus-strip.svg)
 
@@ -12,7 +12,7 @@ I like turning tricky bugs into small, reproducible tests.
 
 ## 已合并贡献 · Merged (6)
 
-以下 6 个 PR 均由本人直接提交并合入上游默认分支（不含共同署名适配与待审提案）。
+以下 6 个 PR 由我提交，均已获上游合并。
 
 | 项目 | 问题与改动 | 验证 / 合并 |
 | :--- | :--- | :--- |
@@ -63,9 +63,9 @@ I like turning tricky bugs into small, reproducible tests.
 
 <a id="open"></a>
 
-## 待审提案 · Open PRs (6)
+## 待审精选 · Selected Open PRs
 
-以下均处于 **open 待审** 状态，尚未合并。
+以下为部分仍在审阅中的提案（均处于 **open 待审** 状态，尚未合并）；完整列表见[全部公开 PR](https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests)。
 
 ### 这两棵树一样吗？（[nx-guides #163](https://github.com/networkx/nx-guides/pull/163) · 待审）
 
