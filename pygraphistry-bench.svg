@@ -75,7 +75,7 @@
     <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
       <!-- Header -->
       <rect class="accent" x="44" y="34" width="6" height="30" rx="3"/>
-      <text class="heading" x="62" y="59" font-size="29" font-weight="700">collapse() 耗时对照 · 8,192 节点</text>
+      <text class="heading" x="62" y="60" font-size="31" font-weight="700">collapse() 耗时对照 · 8,192 节点</text>
 
       <!-- Speedup pill -->
       <rect class="badge-bg" x="952" y="28" width="204" height="44" rx="22" stroke-width="1.5"/>
@@ -90,21 +90,21 @@
       </g>
 
       <!-- Row 1: Baseline 273 ms (660px = 100%) -->
-      <text class="label" x="44" y="131" font-size="22" font-weight="600">逐次扫描边表</text>
+      <text class="label" x="44" y="132" font-size="24" font-weight="600">逐次扫描边表</text>
       <rect class="track" x="312" y="106" width="660" height="34" rx="10"/>
       <rect x="312" y="106" width="660" height="34" rx="10" fill="url(#barBase)"/>
       <text class="val-base" x="996" y="132" font-family="ui-monospace, Consolas, monospace" font-size="26" font-weight="700">273 ms</text>
 
       <!-- Row 2: Optimized 42 ms (42/273 * 660 = 101.5px) -->
-      <text class="label" x="44" y="191" font-size="22" font-weight="600">复用邻接索引</text>
+      <text class="label" x="44" y="192" font-size="24" font-weight="600">复用邻接索引</text>
       <rect class="track" x="312" y="166" width="660" height="34" rx="10"/>
       <rect x="312" y="166" width="102" height="34" rx="10" fill="url(#barFast)"/>
       <text class="val-fast" x="996" y="192" font-family="ui-monospace, Consolas, monospace" font-size="26" font-weight="700">42 ms</text>
 
       <!-- Footer metadata -->
       <line class="divider" x1="44" y1="224" x2="1156" y2="224" stroke-width="1"/>
-      <text class="muted" x="44" y="256" font-size="20" font-weight="500">Windows · pandas 直接调用 · 7 次热运行中位数</text>
-      <text class="muted" x="1156" y="256" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="600" text-anchor="end">PyGraphistry #3256</text>
+      <text class="muted" x="44" y="257" font-size="22" font-weight="500">Windows · pandas 直接调用 · 7 次热运行中位数</text>
+      <text class="muted" x="1156" y="257" font-family="ui-monospace, Consolas, monospace" font-size="22" font-weight="600" text-anchor="end">PyGraphistry #3256</text>
     </g>
   </g>
   <rect class="inner-rim" x="2" y="2" width="1196" height="280" rx="20" fill="none" stroke-width="1"/>

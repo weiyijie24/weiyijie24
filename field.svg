@@ -163,7 +163,7 @@
       <rect class="bar-a" x="69" y="54" width="38" height="4.5" rx="2.25"/>
       <rect class="bar-b" x="115" y="54" width="16" height="4.5" rx="2.25"/>
       <text class="title" x="62" y="152" font-size="94" font-weight="750" letter-spacing="-3.8">weiyijie<tspan class="accent">24</tspan></text>
-      <text class="subtitle" x="69" y="214" font-family="ui-monospace, Consolas, monospace" font-size="28" font-weight="600" letter-spacing="2.4">PYTHON <tspan class="accent">/</tspan> GRAPHS <tspan class="accent">/</tspan> TOOLS</text>
+      <text class="subtitle" x="69" y="216" font-family="ui-monospace, Consolas, monospace" font-size="33" font-weight="600" letter-spacing="1.8">PYTHON <tspan class="accent">/</tspan> GRAPHS <tspan class="accent">/</tspan> TOOLS</text>
     </g>
     <g fill="none" stroke-linejoin="round" stroke-linecap="round">
       <path class="route-glow" d="M662 74L772 211 870 96 968 211 1090 61" stroke-width="24"/>
