@@ -3,16 +3,16 @@
 **你好 👋**　我喜欢用几行代码复现一个棘手的 bug，再写个测试，防止它悄悄回来。<br>
 I like turning tricky bugs into small, reproducible tests.
 
-<sub><a href="#user-content-merged">已合并 (6)</a> · <a href="#user-content-coauthored">共同署名 (1)</a> · <a href="#user-content-open">待审精选</a> · <a href="#user-content-lab">实验与归档</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
+<sub><a href="#user-content-merged">已合并 (7)</a> · <a href="#user-content-coauthored">共同署名 (1)</a> · <a href="#user-content-open">待审精选</a> · <a href="#user-content-lab">实验与归档</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
 
 ![工程方向：图计算与性能、终端与 UI、SQL 与编译器、类型与工具链](./focus-strip.svg)
 
 <a id="开源贡献--open-prs"></a>
 <a id="merged"></a>
 
-## 已合并贡献 · Merged (6)
+## 已合并贡献 · Merged (7)
 
-以下 6 个 PR 由我提交，均已获上游合并。
+以下 7 个 PR 由我提交，均已获上游合并。
 
 | 项目 | 问题与改动 | 验证 / 合并 |
 | :--- | :--- | :--- |
@@ -22,6 +22,7 @@ I like turning tricky bugs into small, reproducible tests.
 | **[RedCell #1430](https://github.com/martian56/redcell/pull/1430)** | 模型目录同步沿用旧列表时输出具体保留原因 | 本地目录测试 35/36 通过 · [`4c710eec`](https://github.com/martian56/redcell/commit/4c710eec) |
 | **[Leo Agent #561](https://github.com/shoaibyazdani/leo-agent/pull/561)** | 基于 `Intl.Segmenter` 按字素簇与显示列宽折行 | Windows `ui-tui` 115/115 · [`1c2fdd88`](https://github.com/shoaibyazdani/leo-agent/commit/1c2fdd88) |
 | **[GoVex #497](https://github.com/govex-go/govex/pull/497)** | 支持多行 `from ... use/export` 补全与自动导入 | 关闭 [#496](https://github.com/govex-go/govex/issues/496) · [`9ec090bd`](https://github.com/govex-go/govex/commit/9ec090bd) |
+| **[json-schema-faker #920](https://github.com/json-schema-faker/json-schema-faker/pull/920)** | 组合 schema 合并时保留 `propertyNames` 合取约束 | 原 [#897](https://github.com/json-schema-faker/json-schema-faker/issues/897) 示例 **0/60 → 60/60** · [`d3b301a2`](https://github.com/json-schema-faker/json-schema-faker/commit/d3b301a2) |
 
 <a id="graph"></a>
 <a id="pygraphistry已合并--线程锁之谜"></a>
@@ -55,11 +56,15 @@ I like turning tricky bugs into small, reproducible tests.
 
 支持多行 `from ... use/export` 语句补全与自动导入，修复回退扫描及 H001 诊断范围。[原问题 #496](https://github.com/govex-go/govex/issues/496) · [PR #497](https://github.com/govex-go/govex/pull/497)
 
+**json-schema-faker #920　·　组合 schema 保留 `propertyNames` 约束**
+
+`mergePairInto()` 合并组合 schema 时会静默丢弃 `propertyNames`，导致通过 `allOf`、`$ref` 兄弟节点或嵌套 `properties` 合并约束时生成非法键名。改动按合取语义保留 `propertyNames`（不修改输入对象），避免丢失约束。原 [#897](https://github.com/json-schema-faker/json-schema-faker/issues/897) 示例在 30 个种子 × 同步/异步 AJV 2020-12 校验下从 **0/60** 升至 **60/60**，11 个新增回归与 823 项测试通过（仅覆盖合并保留部分，不代表整个 `#897` 已解决）。[部分关联 #897](https://github.com/json-schema-faker/json-schema-faker/issues/897) · [PR #920](https://github.com/json-schema-faker/json-schema-faker/pull/920)
+
 <a id="coauthored"></a>
 
 ## 共同署名合入 · Maintainer-Adapted (1)
 
-- **[mtth/avsc #541](https://github.com/mtth/avsc/pull/541) → [#548](https://github.com/mtth/avsc/pull/548)**（关闭 [#448](https://github.com/mtth/avsc/issues/448)）— 原提案 `#541` 提出在 `BlockDecoder` 未读完头部即遇 EOF 时抛出 header 错误；因仓库重构，维护者关闭 `#541` 并适配至 `#548` 合入（[`cb29b774`](https://github.com/mtth/avsc/commit/cb29b774)），提交含 `Co-authored-by: weiyijie24`。**未计入上方 6 个本人直接合入 PR。**
+- **[mtth/avsc #541](https://github.com/mtth/avsc/pull/541) → [#548](https://github.com/mtth/avsc/pull/548)**（关闭 [#448](https://github.com/mtth/avsc/issues/448)）— 原提案 `#541` 提出在 `BlockDecoder` 未读完头部即遇 EOF 时抛出 header 错误；因仓库重构，维护者关闭 `#541` 并适配至 `#548` 合入（[`cb29b774`](https://github.com/mtth/avsc/commit/cb29b774)），提交含 `Co-authored-by: weiyijie24`。**未计入上方 7 个本人直接合入 PR。**
 
 <a id="open"></a>
 
