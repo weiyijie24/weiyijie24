@@ -5,20 +5,22 @@
 **你好 👋**　我喜欢用几行代码复现一个棘手的 bug，再写个测试，防止它悄悄回来。<br>
 I like turning tricky bugs into small, reproducible tests.
 
-<sub><a href="#user-content-merged">已合并 (10)</a> · <a href="#user-content-highlights">代表案例</a> · <a href="#user-content-coauthored">共同署名 (1)</a> · <a href="#user-content-open">待审精选</a> · <a href="#user-content-lab">实验与归档</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
+<sub><a href="#user-content-merged">已合并 (11)</a> · <a href="#user-content-highlights">代表案例</a> · <a href="#user-content-coauthored">共同署名 (1)</a> · <a href="#user-content-open">待审精选</a> · <a href="#user-content-lab">实验与归档</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
 
-![贡献概览：10 个直接合并 PR、8 个上游开源项目、1 个共同署名合入、3 个主攻技术栈](./metrics-strip.svg)
+![贡献概览：11 个直接合并 PR、9 个上游开源项目、1 个共同署名合入、3 个主攻技术栈](./metrics-strip.svg)
 
-![工程方向：Schema 与工具链 (4)、SQL 与编译器 (3)、图计算与几何 (2)、终端与交互 (1)](./focus-strip.svg)
+![工程方向：Schema 与工具链 (5)、SQL 与编译器 (3)、图计算与几何 (2)、终端与交互 (1)](./focus-strip.svg)
 
 <a id="开源贡献--open-prs"></a>
 <a id="merged"></a>
 
-## 已合并贡献 · Merged (10)
+## 已合并贡献 · Merged (11)
 
-以下 10 个 PR 由我直接提交，均已获上游合并（按 4 个工程方向分组：`4 + 3 + 2 + 1 = 10`）。
+以下 11 个 PR 由我直接提交，均已获上游合并（按 4 个工程方向分组：`5 + 3 + 2 + 1 = 11`）。
 
-### Schema 与工具链 (4)
+### Schema 与工具链 (5)
+
+- **[pngjs #417](https://github.com/pngjs/pngjs/pull/417)** — 每次 `PackerAsync.prototype.pack()` 创建独立 `deflate` 流并在发出 PNG 签名前捕获初始化异常，避免重复打包输出 33 字节损坏文件或未捕获异常崩溃（修复 [#252](https://github.com/pngjs/pngjs/issues/252)） · [`3153d921`](https://github.com/pngjs/pngjs/commit/3153d921c1335ab3924838d797c00ba3f9cb4644)
 
 - **[json-schema-faker #923](https://github.com/json-schema-faker/json-schema-faker/pull/923)** — 为 `propertyNames` 前缀正则在重复键时按严格白名单补齐键名，满足 `minProperties`（关闭 [#922](https://github.com/json-schema-faker/json-schema-faker/issues/922)）；100 种子同步/异步 **0/100 → 100/100** · [`f3197070`](https://github.com/json-schema-faker/json-schema-faker/commit/f319707048d4e6d31159045741b8660a2252a5ad)
 - **[json-schema-faker #920](https://github.com/json-schema-faker/json-schema-faker/pull/920)** — 组合 schema 合并时保留 `propertyNames` 约束，避免生成非法键名。原 [#897](https://github.com/json-schema-faker/json-schema-faker/issues/897) 示例 **0/60 → 60/60** · [`d3b301a2`](https://github.com/json-schema-faker/json-schema-faker/commit/d3b301a2)
@@ -65,7 +67,10 @@ I like turning tricky bugs into small, reproducible tests.
   <sub>[关闭 #922](https://github.com/json-schema-faker/json-schema-faker/issues/922) · [PR #923](https://github.com/json-schema-faker/json-schema-faker/pull/923) · [合并提交 `f3197070`](https://github.com/json-schema-faker/json-schema-faker/commit/f319707048d4e6d31159045741b8660a2252a5ad)</sub>
 
 <details>
-<summary><strong>展开其余 7 个已合并 PR 的技术细节</strong></summary>
+<summary><strong>展开其余 8 个已合并 PR 的技术细节</strong></summary>
+
+- **pngjs #417　·　`PackerAsync` 独立 `deflate` 流与初始化异常捕获**
+  每次 `PackerAsync.prototype.pack()` 创建独立 `deflate` 流并在发出 PNG 签名前捕获初始化异常，避免重复打包输出 33 字节损坏文件或因未捕获异常崩溃。[原问题 #252](https://github.com/pngjs/pngjs/issues/252) · [PR #417](https://github.com/pngjs/pngjs/pull/417) · [`3153d921`](https://github.com/pngjs/pngjs/commit/3153d921c1335ab3924838d797c00ba3f9cb4644)
 
 - **flatten-js #369　·　顶点附近点的边界判定**
   `ray_shoot()` 除形状距离判定外，也检查点是否按 `Point.equalTo()` 等于候选边端点；这与逐坐标容差一致，避免顶点容差方框角落因欧氏距离略大于容差而漏判边界。回归覆盖方框四角、坐标越界、线段关系/包含和圆弧端点；PR 描述报告 940 项测试通过、构建成功。[原问题 #368](https://github.com/alexbol99/flatten-js/issues/368) · [PR #369](https://github.com/alexbol99/flatten-js/pull/369) · [`8e17bf16`](https://github.com/alexbol99/flatten-js/commit/8e17bf16d425180f3f4900e8c4dab370f32fad79)
@@ -96,7 +101,7 @@ I like turning tricky bugs into small, reproducible tests.
 
 ## 共同署名合入 · Maintainer-Adapted (1)
 
-- **[mtth/avsc #541](https://github.com/mtth/avsc/pull/541) → [#548](https://github.com/mtth/avsc/pull/548)**（关闭 [#448](https://github.com/mtth/avsc/issues/448)）— 原提案 `#541` 提出在 `BlockDecoder` 未读完头部即遇 EOF 时抛出 header 错误；因仓库重构，维护者关闭 `#541` 并适配至 `#548` 合入（[`cb29b774`](https://github.com/mtth/avsc/commit/cb29b774)），提交含 `Co-authored-by: weiyijie24`。**未计入上方 10 个本人直接合入 PR。**
+- **[mtth/avsc #541](https://github.com/mtth/avsc/pull/541) → [#548](https://github.com/mtth/avsc/pull/548)**（关闭 [#448](https://github.com/mtth/avsc/issues/448)）— 原提案 `#541` 提出在 `BlockDecoder` 未读完头部即遇 EOF 时抛出 header 错误；因仓库重构，维护者关闭 `#541` 并适配至 `#548` 合入（[`cb29b774`](https://github.com/mtth/avsc/commit/cb29b774)），提交含 `Co-authored-by: weiyijie24`。**未计入上方 11 个本人直接合入 PR。**
 
 <a id="open"></a>
 

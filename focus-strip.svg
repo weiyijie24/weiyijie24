@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="136" viewBox="0 0 1200 136" role="img" aria-labelledby="title desc">
   <title id="title">Engineering focus areas</title>
-  <desc id="desc">Four areas mapping all 10 directly merged pull requests: Schema and tooling (4), SQL and compilers (3), graph computing and geometry (2), and terminal and interaction (1).</desc>
+  <desc id="desc">Four areas mapping all 11 directly merged pull requests: Schema and tooling (5), SQL and compilers (3), graph computing and geometry (2), and terminal and interaction (1).</desc>
   <style>
     .card { fill: #f5f9ff; stroke: #c5d7ec; }
     .card-teal { fill: #effaf7; stroke: #b4dfd6; }
@@ -36,16 +36,16 @@
   </style>
 
   <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
-    <!-- Card 1: Schema 与工具链 (4 merged) -->
+    <!-- Card 1: Schema 与工具链 (5 merged) -->
     <g transform="translate(0,0)">
       <rect class="card-teal" x="0.75" y="0.75" width="283.5" height="134.5" rx="18" stroke-width="1.5"/>
       <rect class="inner-rim" x="2" y="2" width="281" height="132" rx="16.75" fill="none" stroke-width="1"/>
       <rect class="icon-bg-b" x="20" y="18" width="36" height="36" rx="10"/>
       <path class="icon-fg-b" d="M33 28L27 36L33 44M43 28L49 36L43 44M40 26L36 46" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       <rect class="pill-bg-b" x="174" y="23" width="88" height="26" rx="13" stroke-width="1"/>
-      <text class="pill-fg-b" x="218" y="40.5" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="600" text-anchor="middle">4 merged</text>
+      <text class="pill-fg-b" x="218" y="40.5" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="600" text-anchor="middle">5 merged</text>
       <text class="title" x="20" y="84" font-size="22" font-weight="700">Schema 与工具链</text>
-      <text class="sub" x="20" y="113" font-family="ui-monospace, Consolas, monospace" font-size="15.5" font-weight="500">JSF · Watchdog · RedCell</text>
+      <text class="sub" x="20" y="113" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="500">JSF · Watchdog · RedCell · pngjs</text>
     </g>
 
     <!-- Card 2: SQL 与编译器 (3 merged) -->
