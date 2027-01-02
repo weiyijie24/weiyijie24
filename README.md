@@ -1,34 +1,50 @@
-![weiyijie24 · Python / Graphs / Tools](./field.svg)
+<a id="top"></a>
+
+![weiyijie24 · Python / TypeScript / Go](./field.svg)
 
 **你好 👋**　我喜欢用几行代码复现一个棘手的 bug，再写个测试，防止它悄悄回来。<br>
 I like turning tricky bugs into small, reproducible tests.
 
-<sub><a href="#user-content-merged">已合并 (10)</a> · <a href="#user-content-coauthored">共同署名 (1)</a> · <a href="#user-content-open">待审精选</a> · <a href="#user-content-lab">实验与归档</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
+<sub><a href="#user-content-merged">已合并 (10)</a> · <a href="#user-content-highlights">代表案例</a> · <a href="#user-content-coauthored">共同署名 (1)</a> · <a href="#user-content-open">待审精选</a> · <a href="#user-content-lab">实验与归档</a> · <a href="https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests">全部公开 PR</a> · <a href="https://github.com/weiyijie24?tab=repositories">代码仓库</a></sub>
 
-![工程方向：图计算与性能、终端与 UI、SQL 与编译器、类型与工具链](./focus-strip.svg)
+![贡献概览：10 个直接合并 PR、8 个上游开源项目、1 个共同署名合入、3 个主攻技术栈](./metrics-strip.svg)
+
+![工程方向：Schema 与工具链 (4)、SQL 与编译器 (3)、图计算与几何 (2)、终端与交互 (1)](./focus-strip.svg)
 
 <a id="开源贡献--open-prs"></a>
 <a id="merged"></a>
 
 ## 已合并贡献 · Merged (10)
 
-以下 10 个 PR 由我直接提交，均已获上游合并。
+以下 10 个 PR 由我直接提交，均已获上游合并（按 4 个工程方向分组：`4 + 3 + 2 + 1 = 10`）。
+
+### Schema 与工具链 (4)
 
 - **[json-schema-faker #923](https://github.com/json-schema-faker/json-schema-faker/pull/923)** — 为 `propertyNames` 前缀正则在重复键时按严格白名单补齐键名，满足 `minProperties`（关闭 [#922](https://github.com/json-schema-faker/json-schema-faker/issues/922)）；100 种子同步/异步 **0/100 → 100/100** · [`f3197070`](https://github.com/json-schema-faker/json-schema-faker/commit/f319707048d4e6d31159045741b8660a2252a5ad)
-- **[flatten-js #369](https://github.com/alexbol99/flatten-js/pull/369)** — `ray_shoot()` 将按坐标容差与边端点 `equalTo()` 的点判为边界，修复顶点附近线段被误判为外部（关闭 [#368](https://github.com/alexbol99/flatten-js/issues/368)）；2027-01-01 合入 `master` · [`8e17bf16`](https://github.com/alexbol99/flatten-js/commit/8e17bf16d425180f3f4900e8c4dab370f32fad79)
-- **[dependency-watchdog #162](https://github.com/martinfrancois/dependency-watchdog/pull/162)** — 清理排除列表时按完整包名边界匹配注释，不再误删 `foo@1.2.30` 等保留项的说明。`src/prune.test.ts` 35/35 · [`fb87886c`](https://github.com/martinfrancois/dependency-watchdog/commit/fb87886c)
 - **[json-schema-faker #920](https://github.com/json-schema-faker/json-schema-faker/pull/920)** — 组合 schema 合并时保留 `propertyNames` 约束，避免生成非法键名。原 [#897](https://github.com/json-schema-faker/json-schema-faker/issues/897) 示例 **0/60 → 60/60** · [`d3b301a2`](https://github.com/json-schema-faker/json-schema-faker/commit/d3b301a2)
-- **[PyGraphistry #3256](https://github.com/graphistry/pygraphistry/pull/3256)** — 修复 `collapse()` 复制连接锁报错，改为只复制待改两张表并复用邻接索引。8,192 节点 **273 → 42 ms** · [`b5ca1a08`](https://github.com/graphistry/pygraphistry/commit/b5ca1a08)
+- **[dependency-watchdog #162](https://github.com/martinfrancois/dependency-watchdog/pull/162)** — 清理排除列表时按完整包名边界匹配注释，不再误删 `foo@1.2.30` 等保留项的说明。`src/prune.test.ts` 35/35 · [`fb87886c`](https://github.com/martinfrancois/dependency-watchdog/commit/fb87886c)
+- **[RedCell #1430](https://github.com/martian56/redcell/pull/1430)** — 模型目录同步沿用旧列表时输出具体保留原因，便于排查回退。本地目录测试 35/36 通过 · [`4c710eec`](https://github.com/martian56/redcell/commit/4c710eec)
+
+### SQL 与编译器 (3)
+
 - **[SQLAlchemy-CUBRID #1540](https://github.com/cubrid-lab/sqlalchemy-cubrid/pull/1540)** — `MERGE` 插入简写改按物理列名匹配，避免 Python `key` 不同时报错或误写。44 项 merge + 738 项离线回归 · [`4349a1ab`](https://github.com/cubrid-lab/sqlalchemy-cubrid/commit/4349a1ab)
 - **[SQLAlchemy-CUBRID #1541](https://github.com/cubrid-lab/sqlalchemy-cubrid/pull/1541)** — 索引过滤条件对比忽略单引号字面量内括号，减少 Alembic 误报差异。162 项离线回归 + 实库 CI · [`46cb95fb`](https://github.com/cubrid-lab/sqlalchemy-cubrid/commit/46cb95fb)
-- **[RedCell #1430](https://github.com/martian56/redcell/pull/1430)** — 模型目录同步沿用旧列表时输出具体保留原因，便于排查回退。本地目录测试 35/36 通过 · [`4c710eec`](https://github.com/martian56/redcell/commit/4c710eec)
-- **[Leo Agent #561](https://github.com/shoaibyazdani/leo-agent/pull/561)** — 改按字素簇与终端显示列宽折行，修复中日韩字符和 emoji 撑破布局。Windows `ui-tui` 115/115 · [`1c2fdd88`](https://github.com/shoaibyazdani/leo-agent/commit/1c2fdd88)
 - **[GoVex #497](https://github.com/govex-go/govex/pull/497)** — 支持多行 `from ... use/export` 语句补全与自动导入。关闭 [#496](https://github.com/govex-go/govex/issues/496) · [`9ec090bd`](https://github.com/govex-go/govex/commit/9ec090bd)
 
+### 图计算与几何 (2)
+
+- **[PyGraphistry #3256](https://github.com/graphistry/pygraphistry/pull/3256)** — 修复 `collapse()` 复制连接锁报错，改为只复制待改两张表并复用邻接索引。8,192 节点 **273 → 42 ms** · [`b5ca1a08`](https://github.com/graphistry/pygraphistry/commit/b5ca1a08)
+- **[flatten-js #369](https://github.com/alexbol99/flatten-js/pull/369)** — `ray_shoot()` 将按坐标容差与边端点 `equalTo()` 的点判为边界，修复顶点附近线段被误判为外部（关闭 [#368](https://github.com/alexbol99/flatten-js/issues/368)）；2027-01-01 合入 `master` · [`8e17bf16`](https://github.com/alexbol99/flatten-js/commit/8e17bf16d425180f3f4900e8c4dab370f32fad79)
+
+### 终端与交互 (1)
+
+- **[Leo Agent #561](https://github.com/shoaibyazdani/leo-agent/pull/561)** — 改按字素簇与终端显示列宽折行，修复中日韩字符和 emoji 撑破布局。Windows `ui-tui` 115/115 · [`1c2fdd88`](https://github.com/shoaibyazdani/leo-agent/commit/1c2fdd88)
+
+<a id="highlights"></a>
 <a id="graph"></a>
 <a id="pygraphistry已合并--线程锁之谜"></a>
 
-### 代表案例
+### 代表案例 · Highlights
 
 **PyGraphistry #3256　·　线程锁与 `collapse()` 性能**
 
@@ -38,17 +54,18 @@ I like turning tricky bugs into small, reproducible tests.
 
 <sub>Windows · pandas 直接调用 · 7 次热运行中位数　|　[原问题 #3255](https://github.com/graphistry/pygraphistry/issues/3255) · [对照数据](https://github.com/graphistry/pygraphistry/pull/3256#issuecomment-8207654775) · [PR #3256](https://github.com/graphistry/pygraphistry/pull/3256)</sub>
 
-**json-schema-faker #920　·　组合 schema 保留 `propertyNames` 约束**
+**json-schema-faker #920 & #923　·　`propertyNames` 约束保留与重复键补齐**
 
-`mergePairInto()` 合并组合 schema 时会静默丢弃 `propertyNames`，导致通过 `allOf`、`$ref` 兄弟节点或嵌套 `properties` 合并约束时生成非法键名。改动按合取语义保留 `propertyNames`（不修改输入对象）。原 [#897](https://github.com/json-schema-faker/json-schema-faker/issues/897) 示例在 30 个种子 × 同步/异步 AJV 2020-12 校验下从 **0/60** 升至 **60/60**，11 个新增回归与 823 项测试通过（仅覆盖合并保留部分，不代表整个 `#897` 已解决）。
+![json-schema-faker #920 与 #923 AJV 2020-12 校验对照：#920 组合 schema 保留从 0/60 升至 60/60，#923 前缀正则重复键补齐从 0/100 升至 100/100](./schema-results.svg)
 
-<sub>[部分关联 #897](https://github.com/json-schema-faker/json-schema-faker/issues/897) · [PR #920](https://github.com/json-schema-faker/json-schema-faker/pull/920) · [合并提交 `d3b301a2`](https://github.com/json-schema-faker/json-schema-faker/commit/d3b301a2)</sub>
+- **#920 组合 schema 保留**：`mergePairInto()` 合并组合 schema 时会静默丢弃 `propertyNames`，导致通过 `allOf`、`$ref` 兄弟节点或嵌套 `properties` 合并约束时生成非法键名。改动按合取语义保留 `propertyNames`（不修改输入对象）。原 [#897](https://github.com/json-schema-faker/json-schema-faker/issues/897) 示例在 30 个种子 × 同步/异步 AJV 2020-12 校验下从 **0/60** 升至 **60/60**，11 个新增回归与 823 项测试通过（仅覆盖合并保留部分，不代表整个 `#897` 已解决）。
+  <sub>[部分关联 #897](https://github.com/json-schema-faker/json-schema-faker/issues/897) · [PR #920](https://github.com/json-schema-faker/json-schema-faker/pull/920) · [合并提交 `d3b301a2`](https://github.com/json-schema-faker/json-schema-faker/commit/d3b301a2)</sub>
+
+- **#923 前缀正则重复键补齐**：`src/generators/object.ts` 抽离 `padTakenKey()`，新增严格白名单 `collectPaddableConstraints()`（仅允许 `type`、`pattern`、`minLength`、`maxLength`、`allOf`）：当 `propertyNames` 含前缀正则（如 `^x-`、`^foo`）且与 `minProperties >= 2` 冲突时为重复键补齐字符，含未知关键字（如 `not`/`oneOf`/`anyOf`/`$ref`/`enum`/`const`）时保持原有重试路径不绕过约束。PR 描述与实测报告 `^x-`、`^foo` 等用例在 100 种子同步/异步 AJV 2020-12 校验下从 100/100 报错变为 100/100 通过；829 项全量测试、`typecheck`、构建、`dist` 冒烟及上游 CI（`test`、`codecov/patch`、`codecov/project`）全通过。
+  <sub>[关闭 #922](https://github.com/json-schema-faker/json-schema-faker/issues/922) · [PR #923](https://github.com/json-schema-faker/json-schema-faker/pull/923) · [合并提交 `f3197070`](https://github.com/json-schema-faker/json-schema-faker/commit/f319707048d4e6d31159045741b8660a2252a5ad)</sub>
 
 <details>
-<summary><strong>展开其余 8 个已合并 PR 的技术细节</strong></summary>
-
-- **json-schema-faker #923　·　`propertyNames` 前缀正则重复键补齐**
-  `src/generators/object.ts` 抽离 `padTakenKey()`，新增严格白名单 `collectPaddableConstraints()`（仅允许 `type`、`pattern`、`minLength`、`maxLength`、`allOf`）：当 `propertyNames` 含前缀正则（如 `^x-`、`^foo`）且与 `minProperties >= 2` 冲突时为重复键补齐字符，含未知关键字（如 `not`/`oneOf`/`anyOf`/`$ref`/`enum`/`const`）时保持原有重试路径不绕过约束。PR 描述与实测报告 `^x-`、`^foo` 等用例在 100 种子同步/异步 AJV 2020-12 校验下从 100/100 报错变为 100/100 通过；829 项全量测试、`typecheck`、构建、`dist` 冒烟及上游 CI（`test`、`codecov/patch`、`codecov/project`）全通过。[关闭 #922](https://github.com/json-schema-faker/json-schema-faker/issues/922) · [PR #923](https://github.com/json-schema-faker/json-schema-faker/pull/923) · [`f3197070`](https://github.com/json-schema-faker/json-schema-faker/commit/f319707048d4e6d31159045741b8660a2252a5ad)
+<summary><strong>展开其余 7 个已合并 PR 的技术细节</strong></summary>
 
 - **flatten-js #369　·　顶点附近点的边界判定**
   `ray_shoot()` 除形状距离判定外，也检查点是否按 `Point.equalTo()` 等于候选边端点；这与逐坐标容差一致，避免顶点容差方框角落因欧氏距离略大于容差而漏判边界。回归覆盖方框四角、坐标越界、线段关系/包含和圆弧端点；PR 描述报告 940 项测试通过、构建成功。[原问题 #368](https://github.com/alexbol99/flatten-js/issues/368) · [PR #369](https://github.com/alexbol99/flatten-js/pull/369) · [`8e17bf16`](https://github.com/alexbol99/flatten-js/commit/8e17bf16d425180f3f4900e8c4dab370f32fad79)
@@ -85,8 +102,11 @@ I like turning tricky bugs into small, reproducible tests.
 
 ## 待审精选 · Selected Open PRs
 
-以下提案均处于 **open 待审** 状态，尚未合并；完整列表见[全部公开 PR](https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests)。
+以下提案均处于 **open 待审/待合入** 状态，尚未合并；完整列表见[全部公开 PR](https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests)。
 
+- **[node-signpdf #348](https://github.com/vbuch/node-signpdf/pull/348)** · 已获维护者 Approved（待合入） — 修复 `placeholder-plain` 保留并更新 PDF trailer `/ID`，覆盖 `/Prev` 链回溯与边界解析；15/15 检查（含 100% 覆盖率）通过。[原问题 #269](https://github.com/vbuch/node-signpdf/issues/269)
+- **[express-openapi-validator #1343](https://github.com/cdimascio/express-openapi-validator/pull/1343)** · 待复审 — 区分 server variable 的 `default` 与 `enum` 校验语义，完成两轮维护者评审修复；4/4 检查通过。[原问题 #889](https://github.com/cdimascio/express-openapi-validator/issues/889)
+- **[rule-engine #147](https://github.com/zeroSteiner/rule-engine/pull/147)** · 待复审 — 处理无 UTC 偏移 `datetime` 在属性访问、比较与容器查找中的溢出问题，已完成两轮维护者评审修复。[原问题 #146](https://github.com/zeroSteiner/rule-engine/issues/146)
 - **[Harper #5797](https://github.com/HarperFast/harper/pull/5797)** · 待审 — 修复 `read_log` 在 `order: 'desc'` 下漏读最新匹配项；3,000 条合成日志对照下从 10/10 失败变为 10/10 与全量倒序一致。[原问题 #4092](https://github.com/HarperFast/harper/issues/4092)
 
 ### 这两棵树一样吗？（[nx-guides #163](https://github.com/networkx/nx-guides/pull/163) · 待审）
@@ -127,4 +147,4 @@ I like turning tricky bugs into small, reproducible tests.
 
 ---
 
-[全部公开 PR](https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests)　·　[代码仓库](https://github.com/weiyijie24?tab=repositories)
+[全部公开 PR](https://github.com/search?q=author%3Aweiyijie24+is%3Apr+is%3Apublic&type=pullrequests)　·　[代码仓库](https://github.com/weiyijie24?tab=repositories)　·　[回到顶部](#user-content-top)

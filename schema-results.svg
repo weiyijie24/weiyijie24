@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">json-schema-faker #920 and #923 propertyNames validation results</title>
+  <desc id="desc">AJV 2020-12 multi-seed sync and async validation comparison: #920 composite schema preservation improved from 0/60 to 60/60, and #923 prefix regex duplicate key padding improved from 0/100 to 100/100.</desc>
+  <style>
+    .bg-0 { stop-color: #f6f9ff; }
+    .bg-1 { stop-color: #edf3fc; }
+    .bg-2 { stop-color: #e4f6f3; }
+    .frame-stroke { stroke: #c3d6ec; }
+    .inner-rim { stroke: #ffffff; opacity: .74; }
+    .dot { fill: #2b5485; opacity: .12; }
+    .grid-line { stroke: #3a6494; opacity: .12; }
+    .heading { fill: #0e1e36; }
+    .label { fill: #1c3554; }
+    .muted { fill: #435f80; }
+    .accent { fill: #0a7a74; }
+    .badge-bg { fill: #d7f2ed; stroke: #8ccfc5; }
+    .badge-text { fill: #075f5b; }
+    .track { fill: #e3ecf7; }
+    .bar-fast-0 { stop-color: #0a8a81; }
+    .bar-fast-1 { stop-color: #21b8a8; }
+    .val-before { fill: #516b8c; }
+    .val-fast { fill: #06635e; }
+    .divider { stroke: #c7d9ee; }
+
+    @media (prefers-color-scheme: dark) {
+      .bg-0 { stop-color: #091426; }
+      .bg-1 { stop-color: #0f203d; }
+      .bg-2 { stop-color: #082e39; }
+      .frame-stroke { stroke: #243f69; }
+      .inner-rim { stroke: #82b8ff; opacity: .12; }
+      .dot { fill: #a1d7ff; opacity: .14; }
+      .grid-line { stroke: #8fc8ff; opacity: .14; }
+      .heading { fill: #f2f7ff; }
+      .label { fill: #ddeaff; }
+      .muted { fill: #a9c3e6; }
+      .accent { fill: #67f0d5; }
+      .badge-bg { fill: #0c3d41; stroke: #2e8d8a; }
+      .badge-text { fill: #7ef7df; }
+      .track { fill: #162a4a; }
+      .bar-fast-0 { stop-color: #1fb8aa; }
+      .bar-fast-1 { stop-color: #67f0d5; }
+      .val-before { fill: #8fb0d8; }
+      .val-fast { fill: #7ef7df; }
+      .divider { stroke: #203960; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="cardBg" x2="1" y2=".4">
+      <stop class="bg-0"/>
+      <stop offset=".58" class="bg-1"/>
+      <stop offset="1" class="bg-2"/>
+    </linearGradient>
+    <linearGradient id="barPass" x2="1" y2="0">
+      <stop class="bar-fast-0"/>
+      <stop offset="1" class="bar-fast-1"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle class="dot" cx="14" cy="14" r="1.2"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="260" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="260" fill="url(#cardBg)"/>
+    <rect width="1200" height="260" fill="url(#dots)"/>
+
+    <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+      <!-- Header -->
+      <rect class="accent" x="44" y="30" width="6" height="28" rx="3"/>
+      <text class="heading" x="62" y="54" font-size="29" font-weight="700">propertyNames 约束修复对照 · AJV 2020-12</text>
+
+      <!-- Pass rate pill -->
+      <rect class="badge-bg" x="946" y="23" width="210" height="42" rx="21" stroke-width="1.5"/>
+      <text class="badge-text" x="1051" y="51" font-size="20" font-weight="700" text-anchor="middle">100% 校验通过</text>
+
+      <!-- Vertical guide lines aligned with bar area (x=378..948, width=570) -->
+      <g class="grid-line" stroke-width="1" stroke-dasharray="4 6">
+        <line x1="378" y1="88" x2="378" y2="196"/>
+        <line x1="568" y1="88" x2="568" y2="196"/>
+        <line x1="758" y1="88" x2="758" y2="196"/>
+        <line x1="948" y1="88" x2="948" y2="196"/>
+      </g>
+
+      <!-- Row 1: #920 -->
+      <text class="label" x="44" y="109" font-size="20" font-weight="600">#920 组合 schema 保留</text>
+      <text class="muted" x="44" y="131" font-size="14.5" font-weight="500">30 种子 × 同步/异步</text>
+      <text class="val-before" x="364" y="120" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="600" text-anchor="end">0%</text>
+      <rect class="track" x="378" y="99" width="570" height="28" rx="8"/>
+      <rect x="378" y="99" width="570" height="28" rx="8" fill="url(#barPass)"/>
+      <text class="val-fast" x="968" y="120" font-family="ui-monospace, Consolas, monospace" font-size="19" font-weight="700">0/60 → 60/60</text>
+
+      <!-- Row 2: #923 -->
+      <text class="label" x="44" y="167" font-size="20" font-weight="600">#923 前缀正则重复键补齐</text>
+      <text class="muted" x="44" y="189" font-size="14.5" font-weight="500">100 种子 × 同步/异步</text>
+      <text class="val-before" x="364" y="178" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="600" text-anchor="end">0%</text>
+      <rect class="track" x="378" y="157" width="570" height="28" rx="8"/>
+      <rect x="378" y="157" width="570" height="28" rx="8" fill="url(#barPass)"/>
+      <text class="val-fast" x="968" y="178" font-family="ui-monospace, Consolas, monospace" font-size="19" font-weight="700">0/100 → 100/100</text>
+
+      <!-- Footer metadata -->
+      <line class="divider" x1="44" y1="208" x2="1156" y2="208" stroke-width="1"/>
+      <text class="muted" x="44" y="239" font-size="19" font-weight="500">AJV 2020-12 · 同步/异步多随机种子校验</text>
+      <text class="muted" x="1156" y="239" font-family="ui-monospace, Consolas, monospace" font-size="19" font-weight="600" text-anchor="end">json-schema-faker #920 &amp; #923</text>
+    </g>
+  </g>
+  <rect class="inner-rim" x="2" y="2" width="1196" height="256" rx="20" fill="none" stroke-width="1"/>
+  <rect class="frame-stroke" x="0.75" y="0.75" width="1198.5" height="258.5" rx="21.25" fill="none" stroke-width="1.5"/>
+</svg>

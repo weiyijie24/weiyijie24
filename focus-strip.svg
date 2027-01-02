@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="136" viewBox="0 0 1200 136" role="img" aria-labelledby="title desc">
   <title id="title">Engineering focus areas</title>
-  <desc id="desc">Four areas backed by public pull requests: graph computing and performance, terminal and UI, SQL and compilers, types and tooling.</desc>
+  <desc id="desc">Four areas mapping all 10 directly merged pull requests: Schema and tooling (4), SQL and compilers (3), graph computing and geometry (2), and terminal and interaction (1).</desc>
   <style>
     .card { fill: #f5f9ff; stroke: #c5d7ec; }
     .card-teal { fill: #effaf7; stroke: #b4dfd6; }
@@ -9,8 +9,13 @@
     .sub { fill: #435f80; }
     .icon-bg-a { fill: #e1ebfc; }
     .icon-fg-a { stroke: #3659c9; fill: #3659c9; }
+    .icon-line-a { stroke: #3659c9; fill: none; }
     .icon-bg-b { fill: #d7f3ee; }
     .icon-fg-b { stroke: #0a7a74; fill: #0a7a74; }
+    .pill-bg-a { fill: #e1ebfc; stroke: #b9c9f0; }
+    .pill-fg-a { fill: #2949b0; }
+    .pill-bg-b { fill: #d7f3ee; stroke: #8ccfc5; }
+    .pill-fg-b { fill: #075f5b; }
 
     @media (prefers-color-scheme: dark) {
       .card { fill: #0e1e38; stroke: #243f69; }
@@ -20,54 +25,67 @@
       .sub { fill: #a9c3e6; }
       .icon-bg-a { fill: #1a2f59; }
       .icon-fg-a { stroke: #8ea9ff; fill: #8ea9ff; }
+      .icon-line-a { stroke: #8ea9ff; fill: none; }
       .icon-bg-b { fill: #0d4043; }
       .icon-fg-b { stroke: #67f0d5; fill: #67f0d5; }
+      .pill-bg-a { fill: #1a2f59; stroke: #385896; }
+      .pill-fg-a { fill: #b4c8ff; }
+      .pill-bg-b { fill: #0d4043; stroke: #2e8d8a; }
+      .pill-fg-b { fill: #7ef7df; }
     }
   </style>
 
   <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
-    <!-- Card 1: 图计算与性能 -->
+    <!-- Card 1: Schema 与工具链 (4 merged) -->
     <g transform="translate(0,0)">
-      <rect class="card-teal" x="0.75" y="0.75" width="283.5" height="130.5" rx="18" stroke-width="1.5"/>
-      <rect class="inner-rim" x="2" y="2" width="281" height="128" rx="16.75" fill="none" stroke-width="1"/>
-      <rect class="icon-bg-b" x="22" y="28" width="44" height="44" rx="12"/>
-      <path class="icon-fg-b" d="M33 56L44 39L55 56" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle class="icon-fg-b" cx="33" cy="56" r="3.2"/>
-      <circle class="icon-fg-b" cx="44" cy="39" r="3.2"/>
-      <circle class="icon-fg-b" cx="55" cy="56" r="3.2"/>
-      <text class="title" x="76" y="56" font-size="25" font-weight="700">图计算与性能</text>
-      <text class="sub" x="24" y="103" font-family="ui-monospace, Consolas, monospace" font-size="21" font-weight="500">PyGraphistry · Graph</text>
+      <rect class="card-teal" x="0.75" y="0.75" width="283.5" height="134.5" rx="18" stroke-width="1.5"/>
+      <rect class="inner-rim" x="2" y="2" width="281" height="132" rx="16.75" fill="none" stroke-width="1"/>
+      <rect class="icon-bg-b" x="20" y="18" width="36" height="36" rx="10"/>
+      <path class="icon-fg-b" d="M33 28L27 36L33 44M43 28L49 36L43 44M40 26L36 46" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect class="pill-bg-b" x="174" y="23" width="88" height="26" rx="13" stroke-width="1"/>
+      <text class="pill-fg-b" x="218" y="40.5" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="600" text-anchor="middle">4 merged</text>
+      <text class="title" x="20" y="84" font-size="22" font-weight="700">Schema 与工具链</text>
+      <text class="sub" x="20" y="113" font-family="ui-monospace, Consolas, monospace" font-size="15.5" font-weight="500">JSF · Watchdog · RedCell</text>
     </g>
 
-    <!-- Card 2: 终端与 UI -->
+    <!-- Card 2: SQL 与编译器 (3 merged) -->
     <g transform="translate(305,0)">
-      <rect class="card" x="0.75" y="0.75" width="283.5" height="130.5" rx="18" stroke-width="1.5"/>
-      <rect class="inner-rim" x="2" y="2" width="281" height="128" rx="16.75" fill="none" stroke-width="1"/>
-      <rect class="icon-bg-a" x="22" y="28" width="44" height="44" rx="12"/>
-      <path class="icon-fg-a" d="M34 42L42 50L34 58M45 58H55" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-      <text class="title" x="76" y="56" font-size="25" font-weight="700">终端与 UI</text>
-      <text class="sub" x="24" y="103" font-family="ui-monospace, Consolas, monospace" font-size="21" font-weight="500">Leo Agent · Xonsh</text>
+      <rect class="card" x="0.75" y="0.75" width="283.5" height="134.5" rx="18" stroke-width="1.5"/>
+      <rect class="inner-rim" x="2" y="2" width="281" height="132" rx="16.75" fill="none" stroke-width="1"/>
+      <rect class="icon-bg-a" x="20" y="18" width="36" height="36" rx="10"/>
+      <ellipse class="icon-line-a" cx="38" cy="29" rx="9" ry="3.5" fill="none" stroke-width="2"/>
+      <path class="icon-line-a" d="M29 29V42C29 44 33 45.5 38 45.5C43 45.5 47 44 47 42V29M29 35.5C29 37.5 33 39 38 39C43 39 47 37.5 47 35.5" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect class="pill-bg-a" x="174" y="23" width="88" height="26" rx="13" stroke-width="1"/>
+      <text class="pill-fg-a" x="218" y="40.5" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="600" text-anchor="middle">3 merged</text>
+      <text class="title" x="20" y="84" font-size="22" font-weight="700">SQL 与编译器</text>
+      <text class="sub" x="20" y="113" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="500">CUBRID · GoVex LSP</text>
     </g>
 
-    <!-- Card 3: SQL 与编译器 -->
+    <!-- Card 3: 图计算与几何 (2 merged) -->
     <g transform="translate(610,0)">
-      <rect class="card-teal" x="0.75" y="0.75" width="283.5" height="130.5" rx="18" stroke-width="1.5"/>
-      <rect class="inner-rim" x="2" y="2" width="281" height="128" rx="16.75" fill="none" stroke-width="1"/>
-      <rect class="icon-bg-b" x="22" y="28" width="44" height="44" rx="12"/>
-      <ellipse class="icon-fg-b" cx="44" cy="41" rx="11" ry="4.5" fill="none" stroke-width="2.4"/>
-      <path class="icon-fg-b" d="M33 41V57C33 59.5 37.9 61.5 44 61.5C50.1 61.5 55 59.5 55 57V41M33 49C33 51.5 37.9 53.5 44 53.5C50.1 53.5 55 51.5 55 49" fill="none" stroke-width="2.4"/>
-      <text class="title" x="76" y="56" font-size="25" font-weight="700">SQL 与编译器</text>
-      <text class="sub" x="24" y="103" font-family="ui-monospace, Consolas, monospace" font-size="21" font-weight="500">CUBRID · GoVex LSP</text>
+      <rect class="card-teal" x="0.75" y="0.75" width="283.5" height="134.5" rx="18" stroke-width="1.5"/>
+      <rect class="inner-rim" x="2" y="2" width="281" height="132" rx="16.75" fill="none" stroke-width="1"/>
+      <rect class="icon-bg-b" x="20" y="18" width="36" height="36" rx="10"/>
+      <path class="icon-fg-b" d="M29 41L38 27L47 41" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle class="icon-fg-b" cx="29" cy="41" r="2.6"/>
+      <circle class="icon-fg-b" cx="38" cy="27" r="2.6"/>
+      <circle class="icon-fg-b" cx="47" cy="41" r="2.6"/>
+      <rect class="pill-bg-b" x="174" y="23" width="88" height="26" rx="13" stroke-width="1"/>
+      <text class="pill-fg-b" x="218" y="40.5" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="600" text-anchor="middle">2 merged</text>
+      <text class="title" x="20" y="84" font-size="22" font-weight="700">图计算与几何</text>
+      <text class="sub" x="20" y="113" font-family="ui-monospace, Consolas, monospace" font-size="15.5" font-weight="500">PyGraphistry · flatten-js</text>
     </g>
 
-    <!-- Card 4: 类型与工具链 -->
+    <!-- Card 4: 终端与交互 (1 merged) -->
     <g transform="translate(915,0)">
-      <rect class="card" x="0.75" y="0.75" width="283.5" height="130.5" rx="18" stroke-width="1.5"/>
-      <rect class="inner-rim" x="2" y="2" width="281" height="128" rx="16.75" fill="none" stroke-width="1"/>
-      <rect class="icon-bg-a" x="22" y="28" width="44" height="44" rx="12"/>
-      <path class="icon-fg-a" d="M38 41L31 50L38 59M50 41L57 50L50 59M46 38L42 62" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <text class="title" x="76" y="56" font-size="25" font-weight="700">类型与工具链</text>
-      <text class="sub" x="24" y="103" font-family="ui-monospace, Consolas, monospace" font-size="21" font-weight="500">tsoa · RedCell</text>
+      <rect class="card" x="0.75" y="0.75" width="283.5" height="134.5" rx="18" stroke-width="1.5"/>
+      <rect class="inner-rim" x="2" y="2" width="281" height="132" rx="16.75" fill="none" stroke-width="1"/>
+      <rect class="icon-bg-a" x="20" y="18" width="36" height="36" rx="10"/>
+      <path class="icon-fg-a" d="M30 29L37 36L30 43M40 43H48" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect class="pill-bg-a" x="174" y="23" width="88" height="26" rx="13" stroke-width="1"/>
+      <text class="pill-fg-a" x="218" y="40.5" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="600" text-anchor="middle">1 merged</text>
+      <text class="title" x="20" y="84" font-size="22" font-weight="700">终端与交互</text>
+      <text class="sub" x="20" y="113" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="500">Leo Agent · Xonsh</text>
     </g>
   </g>
 </svg>

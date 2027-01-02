@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="title desc">
-  <title id="title">weiyijie24 · Python, graphs and tools</title>
-  <desc id="desc">A light/dark adaptive graph banner with refined coordinate textures, flowing curves, and connected nodes tracing a W on the right.</desc>
+  <title id="title">weiyijie24 · Python, TypeScript and Go</title>
+  <desc id="desc">A light/dark adaptive graph banner with refined coordinate textures, flowing curves, and connected nodes tracing a W on the right, highlighting Python, TypeScript and Go contributions.</desc>
   <style>
     .bg-0 { stop-color: #f6f9ff; }
     .bg-1 { stop-color: #edf3fc; }
@@ -23,6 +23,7 @@
     .title { fill: #0e1e36; }
     .accent { fill: #0a7a74; }
     .subtitle { fill: #334e70; }
+    .meta { fill: #516b8c; opacity: .88; }
     .bar-a { fill: #0a7a74; }
     .bar-b { fill: #4f6de0; opacity: .6; }
     .route-glow { stroke: #1aa8a0; opacity: .18; }
@@ -63,6 +64,7 @@
       .title { fill: #f3f8ff; }
       .accent { fill: #67f0d5; }
       .subtitle { fill: #c6dafb; }
+      .meta { fill: #8fb0d8; opacity: .88; }
       .bar-a { fill: #67f0d5; }
       .bar-b { fill: #8ba8ff; opacity: .7; }
       .route-glow { stroke: #55f6cc; opacity: .20; }
@@ -139,7 +141,6 @@
     <path d="M540 0H1200V284H540Z" fill="url(#grid)"/>
     <path d="M560 0H1200V284H560Z" fill="url(#dots)"/>
     <g class="tick" stroke-width="1.5" stroke-linecap="round">
-      <path d="M62 246H82M90 246H98"/>
       <path d="M1142 36V52M1134 44H1150"/>
       <path d="M614 238V248M609 243H619"/>
     </g>
@@ -163,7 +164,8 @@
       <rect class="bar-a" x="69" y="54" width="38" height="4.5" rx="2.25"/>
       <rect class="bar-b" x="115" y="54" width="16" height="4.5" rx="2.25"/>
       <text class="title" x="62" y="152" font-size="94" font-weight="750" letter-spacing="-3.8">weiyijie<tspan class="accent">24</tspan></text>
-      <text class="subtitle" x="69" y="216" font-family="ui-monospace, Consolas, monospace" font-size="33" font-weight="600" letter-spacing="1.8">PYTHON <tspan class="accent">/</tspan> GRAPHS <tspan class="accent">/</tspan> TOOLS</text>
+      <text class="subtitle" x="69" y="214" font-family="ui-monospace, Consolas, monospace" font-size="31" font-weight="600" letter-spacing="1.2">PYTHON <tspan class="accent">/</tspan> TYPESCRIPT <tspan class="accent">/</tspan> GO</text>
+      <text class="meta" x="69" y="246" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="500" letter-spacing="0.2">BUG REPROS · GRAPHS · TOOLING</text>
     </g>
     <g fill="none" stroke-linejoin="round" stroke-linecap="round">
       <path class="route-glow" d="M662 74L772 211 870 96 968 211 1090 61" stroke-width="24"/>

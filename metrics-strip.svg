@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="124" viewBox="0 0 1200 124" role="img" aria-labelledby="title desc">
+  <title id="title">Contribution summary metrics</title>
+  <desc id="desc">Four stable metrics: 10 directly merged pull requests, 8 distinct upstream repositories, 1 co-authored maintainer-adapted merge in avsc, and 3 primary stacks (Python, TypeScript/JavaScript, and Go).</desc>
+  <style>
+    .card { fill: #f5f9ff; stroke: #c5d7ec; }
+    .card-teal { fill: #effaf7; stroke: #b4dfd6; }
+    .inner-rim { stroke: #ffffff; opacity: .72; }
+    .num-teal { fill: #0a7a74; }
+    .num-cobalt { fill: #3659c9; }
+    .bar-teal { fill: #0a7a74; opacity: .75; }
+    .bar-cobalt { fill: #4f6de0; opacity: .75; }
+    .title { fill: #0e1e36; }
+    .sub { fill: #435f80; }
+
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #0e1e38; stroke: #243f69; }
+      .card-teal { fill: #09292f; stroke: #1b5657; }
+      .inner-rim { stroke: #82b8ff; opacity: .10; }
+      .num-teal { fill: #67f0d5; }
+      .num-cobalt { fill: #8ea9ff; }
+      .bar-teal { fill: #67f0d5; opacity: .72; }
+      .bar-cobalt { fill: #8ea9ff; opacity: .72; }
+      .title { fill: #f2f7ff; }
+      .sub { fill: #a9c3e6; }
+    }
+  </style>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <!-- Card 1: 直接合并 PR -->
+    <g transform="translate(0,0)">
+      <rect class="card-teal" x="0.75" y="0.75" width="283.5" height="122.5" rx="18" stroke-width="1.5"/>
+      <rect class="inner-rim" x="2" y="2" width="281" height="120" rx="16.75" fill="none" stroke-width="1"/>
+      <rect class="bar-teal" x="24" y="20" width="28" height="3.5" rx="1.75"/>
+      <text class="num-teal" x="52" y="80" font-family="ui-monospace, Consolas, monospace" font-size="46" font-weight="700" text-anchor="middle">10</text>
+      <text class="title" x="92" y="57" font-size="22" font-weight="700">直接合并 PR</text>
+      <text class="sub" x="92" y="84" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="500">Upstream Merged</text>
+    </g>
+
+    <!-- Card 2: 上游开源项目 -->
+    <g transform="translate(305,0)">
+      <rect class="card" x="0.75" y="0.75" width="283.5" height="122.5" rx="18" stroke-width="1.5"/>
+      <rect class="inner-rim" x="2" y="2" width="281" height="120" rx="16.75" fill="none" stroke-width="1"/>
+      <rect class="bar-cobalt" x="24" y="20" width="28" height="3.5" rx="1.75"/>
+      <text class="num-cobalt" x="52" y="80" font-family="ui-monospace, Consolas, monospace" font-size="46" font-weight="700" text-anchor="middle">8</text>
+      <text class="title" x="92" y="57" font-size="22" font-weight="700">上游开源项目</text>
+      <text class="sub" x="92" y="84" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="500">Distinct Repositories</text>
+    </g>
+
+    <!-- Card 3: 共同署名合入 -->
+    <g transform="translate(610,0)">
+      <rect class="card-teal" x="0.75" y="0.75" width="283.5" height="122.5" rx="18" stroke-width="1.5"/>
+      <rect class="inner-rim" x="2" y="2" width="281" height="120" rx="16.75" fill="none" stroke-width="1"/>
+      <rect class="bar-teal" x="24" y="20" width="28" height="3.5" rx="1.75"/>
+      <text class="num-teal" x="52" y="80" font-family="ui-monospace, Consolas, monospace" font-size="46" font-weight="700" text-anchor="middle">1</text>
+      <text class="title" x="92" y="57" font-size="22" font-weight="700">共同署名合入</text>
+      <text class="sub" x="92" y="84" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="500">Co-authored · avsc</text>
+    </g>
+
+    <!-- Card 4: 主攻技术栈 -->
+    <g transform="translate(915,0)">
+      <rect class="card" x="0.75" y="0.75" width="283.5" height="122.5" rx="18" stroke-width="1.5"/>
+      <rect class="inner-rim" x="2" y="2" width="281" height="120" rx="16.75" fill="none" stroke-width="1"/>
+      <rect class="bar-cobalt" x="24" y="20" width="28" height="3.5" rx="1.75"/>
+      <text class="num-cobalt" x="52" y="80" font-family="ui-monospace, Consolas, monospace" font-size="46" font-weight="700" text-anchor="middle">3</text>
+      <text class="title" x="92" y="57" font-size="22" font-weight="700">主攻技术栈</text>
+      <text class="sub" x="92" y="84" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="500">Python · TS/JS · Go</text>
+    </g>
+  </g>
+</svg>
